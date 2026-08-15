@@ -1,0 +1,19 @@
+品牌,型号,处理器型号,内存容量_GB,存储容量_GB,电池容量_mAh,价格_元,库存数量,适用场景
+星舟,X1,Qualcomm Snapdragon 8 Gen 3,12,256,5000,4299,8,摄影/游戏
+星舟,X1 Pro,Qualcomm Snapdragon 8 Gen 3,16,512,5400,5299,3,摄影/游戏/商务
+星舟,X1 Ultra,Qualcomm Snapdragon 8 Gen 3,16,1024,5600,6499,0,专业摄影/游戏
+云图,C20,MediaTek Dimensity 8300,8,256,5200,2499,15,学生/性价比/日常
+云图,C20 Plus,MediaTek Dimensity 8300,12,512,5500,2999,6,学生/长续航/影音
+云图,C30 Pro,MediaTek Dimensity 9300+,16,512,5100,4599,4,游戏/摄影
+极光,A7,Qualcomm Snapdragon 7+ Gen 3,8,256,4800,2799,12,轻薄/日常/学生
+极光,A7 Pro,Qualcomm Snapdragon 8s Gen 3,12,512,5000,3499,7,轻薄/游戏/摄影
+极光,A7 Max,Qualcomm Snapdragon 8s Gen 3,16,512,6000,3999,5,长续航/户外/游戏
+凌云,B5,Kirin 9010,12,256,5050,3999,9,商务/通信/日常
+凌云,B5 Pro,Kirin 9010,16,512,5200,4999,2,商务/摄影/通信
+凌云,B5 Ultra,Kirin 9010,16,1024,5500,5999,0,商务/专业摄影
+远峰,R3,MediaTek Dimensity 7300,8,128,6500,1999,20,户外/长续航/性价比
+远峰,R3 Pro,MediaTek Dimensity 8300,12,256,6800,2699,10,户外/长续航/影音
+远峰,R3 Max,Qualcomm Snapdragon 8s Gen 3,12,512,7000,3699,1,户外/长续航/游戏
+青禾,S2,Qualcomm Snapdragon 7 Gen 3,8,256,4600,2299,18,轻薄/日常/学生
+青禾,S2 Pro,Qualcomm Snapdragon 7+ Gen 3,12,256,4800,2899,11,轻薄/摄影/日常
+青禾,S2 Air,Qualcomm Snapdragon 7 Gen 3,8,128,4300,2099,0,轻薄/日常

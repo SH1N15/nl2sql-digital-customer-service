@@ -1,0 +1,26 @@
+{
+  "table_name": "tablet",
+  "aliases": ["平板", "平板电脑"],
+  "columns": [
+    {"name": "品牌", "type": "TEXT"},
+    {"name": "型号", "type": "TEXT"},
+    {"name": "处理器型号", "type": "TEXT"},
+    {"name": "屏幕尺寸_英寸", "type": "REAL"},
+    {"name": "内存容量_GB", "type": "INTEGER"},
+    {"name": "存储容量_GB", "type": "INTEGER"},
+    {"name": "电池容量_mAh", "type": "INTEGER"},
+    {"name": "价格_元", "type": "REAL"},
+    {"name": "库存数量", "type": "INTEGER"},
+    {"name": "适用场景", "type": "TEXT"}
+  ],
+  "field_aliases": {
+    "处理器型号": ["处理器", "芯片", "SoC"],
+    "屏幕尺寸_英寸": ["屏幕", "屏幕尺寸", "尺寸"],
+    "内存容量_GB": ["内存", "运行内存"],
+    "存储容量_GB": ["存储", "机身存储"],
+    "电池容量_mAh": ["电池", "电池容量"],
+    "价格_元": ["价格", "价位", "预算"]
+  },
+  "component_columns": ["处理器型号"],
+  "semantic_columns": ["适用场景"]
+}

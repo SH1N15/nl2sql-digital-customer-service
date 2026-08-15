@@ -1,0 +1,11 @@
+# Runtime dependencies for the catalog CLI and Web Agent.
+# GPU model servers are separate processes; see requirements-cloud-a10.freeze.txt.
+openai>=1.99,<3
+openpyxl>=3.1,<4
+pydantic>=2.10,<3
+pydantic-settings>=2.7,<3
+sqlglot>=27,<30
+tenacity>=9,<10
+typer>=0.16,<1
+fastapi>=0.115,<1
+uvicorn>=0.30,<1

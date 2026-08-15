@@ -1,0 +1,17 @@
+品牌,型号,处理器型号,屏幕尺寸_英寸,内存容量_GB,存储容量_GB,电池容量_mAh,价格_元,库存数量,适用场景
+墨海,Tab A10,Qualcomm Snapdragon 7 Gen 3,10.4,8,128,7600,1999,16,学习/影音/日常
+墨海,Tab A10 Plus,Qualcomm Snapdragon 7+ Gen 3,11.0,12,256,8200,2699,9,学习/影音/轻办公
+墨海,Tab A12 Pro,Qualcomm Snapdragon 8s Gen 3,12.1,12,512,9000,3699,4,游戏/影音/轻办公
+星屏,Pad S8,MediaTek Dimensity 8300,11.0,8,256,8000,2399,13,学习/游戏/影音
+星屏,Pad S8 Pro,MediaTek Dimensity 9300+,12.4,16,512,10000,4299,3,游戏/绘画/影音
+星屏,Pad S8 Ultra,MediaTek Dimensity 9300+,14.0,16,1024,12000,5499,0,绘画/专业创作/办公
+书云,Note P10,Kirin 9000S,10.8,8,256,7800,2599,12,阅读/笔记/学习
+书云,Note P12,Kirin 9010,12.0,12,512,9500,3899,5,阅读/笔记/办公
+书云,Note P13 Pro,Kirin 9010,13.2,16,1024,11000,5199,1,专业创作/办公/绘画
+极页,Game G9,Qualcomm Snapdragon 8 Gen 3,9.0,12,256,7000,3299,7,游戏/便携/影音
+极页,Game G11,Qualcomm Snapdragon 8 Gen 3,11.0,16,512,9000,4499,2,游戏/高刷新率/影音
+极页,Game G13 Max,Qualcomm Snapdragon 8 Gen 3,13.0,16,1024,11500,5799,0,游戏/高刷新率/直播
+远岚,Work W11,Intel Core Ultra 5 125U,11.6,16,512,8500,4699,6,办公/键盘输入/出差
+远岚,Work W13,Intel Core Ultra 7 155U,13.0,16,1024,9800,6499,2,办公/专业创作/出差
+青简,Mini M8,Qualcomm Snapdragon 7 Gen 3,8.4,8,128,6000,1799,20,阅读/便携/日常
+青简,Mini M9 Pro,Qualcomm Snapdragon 7+ Gen 3,9.0,12,256,6800,2499,8,阅读/便携/游戏

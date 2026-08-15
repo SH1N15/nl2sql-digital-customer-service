@@ -1,0 +1,15 @@
+# Verified serving stack: Python 3.12.13, CUDA 12.8, NVIDIA A10.
+#
+# This is an environment inventory, not an installation command for an already
+# working DSW image. Reinstalling torch or vLLM can replace CUDA-bound packages.
+# Install requirements.txt for application dependencies; preserve these GPU
+# versions from the cloud image.
+accelerate==1.14.0
+bitsandbytes==0.50.0
+huggingface-hub==1.25.1
+modelscope==1.39.0
+modelscope-hub==0.1.8
+peft==0.19.1
+torch==2.10.0
+transformers==5.8.1
+vllm==0.19.1

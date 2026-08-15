@@ -1,0 +1,6128 @@
+{
+  "dialect": "sqlite",
+  "ddl": "-- air_conditioner\nCREATE TABLE IF NOT EXISTS \"air_conditioner\" (\n\"品牌\" TEXT,\n  \"系列\" TEXT,\n  \"型号\" TEXT,\n  \"颜色\" TEXT,\n  \"适用面积_平方米\" INTEGER,\n  \"能效等级\" INTEGER,\n  \"制冷量_W\" INTEGER,\n  \"制热量_W\" INTEGER,\n  \"额定功率_W\" INTEGER,\n  \"电源电压_V\" INTEGER,\n  \"电源频率_Hz\" INTEGER,\n  \"电源相数\" TEXT,\n  \"制冷功率_W\" INTEGER,\n  \"制热功率_W\" INTEGER,\n  \"循环风量_立方米每小时\" INTEGER,\n  \"噪音_dB\" INTEGER,\n  \"室内机尺寸\" TEXT,\n  \"室外机尺寸\" TEXT,\n  \"室内机重量_kg\" TEXT,\n  \"室外机重量_kg\" INTEGER,\n  \"安装方式\" TEXT,\n  \"出风口数量\" TEXT,\n  \"空调类型\" TEXT,\n  \"变频类型\" TEXT,\n  \"冷媒类型\" TEXT,\n  \"管道长度_m\" REAL,\n  \"最大管道长度_m\" INTEGER,\n  \"最大高度差_m\" INTEGER,\n  \"压缩机品牌\" TEXT,\n  \"压缩机类型\" TEXT,\n  \"过滤网类型\" TEXT,\n  \"自清洁功能\" TEXT,\n  \"除湿量_升每小时\" TEXT,\n  \"除湿功能\" TEXT,\n  \"加湿功能\" TEXT,\n  \"空气净化功能\" TEXT,\n  \"负离子功能\" TEXT,\n  \"WiFi控制\" TEXT,\n  \"智能控制\" TEXT,\n  \"语音控制\" TEXT,\n  \"定时功能\" TEXT,\n  \"睡眠模式\" TEXT,\n  \"节能模式\" TEXT,\n  \"自动运行模式\" TEXT,\n  \"制热最低温度_℃\" INTEGER,\n  \"制冷最高温度_℃\" INTEGER,\n  \"适用电压范围_V\" TEXT,\n  \"防护等级\" TEXT,\n  \"室外机防腐等级\" TEXT,\n  \"适用气候类型\" TEXT,\n  \"年耗电量_kWh\" INTEGER,\n  \"能效比_制冷\" REAL,\n  \"能效比_制热\" REAL,\n  \"制冷剂充注量_kg\" REAL,\n  \"连接管规格\" TEXT,\n  \"电源线长度_m\" REAL,\n  \"遥控器类型\" TEXT,\n  \"显示屏类型\" TEXT,\n  \"风速档位数\" TEXT,\n  \"摆风方式\" TEXT,\n  \"导风板数量\" TEXT,\n  \"室内机颜色\" TEXT,\n  \"室外机颜色\" TEXT,\n  \"保修年限_年\" INTEGER,\n  \"压缩机保修年限_年\" INTEGER,\n  \"产品认证\" TEXT,\n  \"执行标准\" TEXT,\n  \"生产日期\" TEXT,\n  \"上市年份\" INTEGER,\n  \"适用场景\" TEXT\n);\n\n-- desktop_computer\nCREATE TABLE IF NOT EXISTS \"desktop_computer\" (\n\"品牌\" TEXT,\n  \"系列\" TEXT,\n  \"型号\" TEXT,\n  \"处理器品牌\" TEXT,\n  \"处理器型号\" TEXT,\n  \"处理器核心数\" INTEGER,\n  \"处理器线程数\" INTEGER,\n  \"处理器基础频率_GHz\" REAL,\n  \"处理器最大睿频_GHz\" REAL,\n  \"处理器缓存_MB\" REAL,\n  \"内存容量_GB\" REAL,\n  \"内存类型\" TEXT,\n  \"内存频率_MHz\" INTEGER,\n  \"内存插槽数\" INTEGER,\n  \"最大支持内存_GB\" REAL,\n  \"硬盘类型\" TEXT,\n  \"硬盘容量_GB\" INTEGER,\n  \"硬盘转速_RPM\" INTEGER,\n  \"固态硬盘容量_GB\" INTEGER,\n  \"硬盘接口类型\" TEXT,\n  \"硬盘数量\" INTEGER,\n  \"显卡类型\" TEXT,\n  \"显卡品牌\" TEXT,\n  \"显卡型号\" TEXT,\n  \"显存容量_GB\" REAL,\n  \"显存类型\" TEXT,\n  \"显卡接口\" TEXT,\n  \"主板芯片组\" TEXT,\n  \"主板品牌\" TEXT,\n  \"主板规格\" TEXT,\n  \"电源功率_W\" INTEGER,\n  \"电源认证\" TEXT,\n  \"机箱类型\" TEXT,\n  \"机箱材质\" TEXT,\n  \"机箱颜色\" TEXT,\n  \"散热方式\" TEXT,\n  \"散热器类型\" TEXT,\n  \"操作系统\" TEXT,\n  \"操作系统版本\" TEXT,\n  \"是否预装系统\" TEXT,\n  \"光驱类型\" TEXT,\n  \"是否含光驱\" TEXT,\n  \"网卡类型\" TEXT,\n  \"网络速率_Mbps\" INTEGER,\n  \"无线网卡标准\" TEXT,\n  \"蓝牙版本\" TEXT,\n  \"USB接口数量\" INTEGER,\n  \"USB30接口数量\" INTEGER,\n  \"USB_Type_C接口数量\" INTEGER,\n  \"HDMI接口数量\" INTEGER,\n  \"DisplayPort接口数量\" INTEGER,\n  \"VGA接口数量\" INTEGER,\n  \"音频接口数量\" INTEGER,\n  \"读卡器\" TEXT,\n  \"键鼠套装是否包含\" TEXT,\n  \"显示器是否包含\" TEXT,\n  \"整机功耗_W\" INTEGER,\n  \"产品尺寸_mm\" TEXT,\n  \"整机重量_kg\" REAL,\n  \"适用场景\" TEXT,\n  \"上市年份\" INTEGER,\n  \"上市月份\" INTEGER,\n  \"产品颜色\" TEXT,\n  \"质保年限_年\" INTEGER,\n  \"售后服务类型\" TEXT,\n  \"能效等级\" TEXT,\n  \"噪音等级_dB\" INTEGER,\n  \"RGB灯效\" TEXT,\n  \"是否支持扩展\" TEXT,\n  \"商品编码\" TEXT\n);\n\n-- digital_camera\nCREATE TABLE IF NOT EXISTS \"digital_camera\" (\n\"品牌\" TEXT,\n  \"系列\" TEXT,\n  \"型号\" TEXT,\n  \"颜色\" TEXT,\n  \"上市年份\" INTEGER,\n  \"产品类型\" TEXT,\n  \"传感器类型\" TEXT,\n  \"传感器尺寸\" TEXT,\n  \"有效像素_万\" INTEGER,\n  \"最大分辨率\" TEXT,\n  \"光学变焦倍数_倍\" REAL,\n  \"数字变焦倍数_倍\" REAL,\n  \"镜头卡口类型\" TEXT,\n  \"镜头焦距范围_mm\" TEXT,\n  \"最大光圈\" TEXT,\n  \"最小光圈\" TEXT,\n  \"快门速度范围\" TEXT,\n  \"快门类型\" TEXT,\n  \"连拍速度_张每秒\" REAL,\n  \"ISO范围\" TEXT,\n  \"自动对焦点数\" INTEGER,\n  \"对焦模式\" TEXT,\n  \"测光模式\" TEXT,\n  \"曝光模式\" TEXT,\n  \"白平衡模式\" TEXT,\n  \"防抖类型\" TEXT,\n  \"防抖级数_级\" INTEGER,\n  \"取景器类型\" TEXT,\n  \"取景器分辨率_万点\" REAL,\n  \"液晶屏尺寸_英寸\" REAL,\n  \"液晶屏分辨率_万点\" REAL,\n  \"屏幕是否可翻转\" TEXT,\n  \"触摸屏\" TEXT,\n  \"视频分辨率\" TEXT,\n  \"视频帧率_fps\" INTEGER,\n  \"视频格式\" TEXT,\n  \"内置存储容量_GB\" REAL,\n  \"存储卡类型\" TEXT,\n  \"内置闪光灯\" TEXT,\n  \"热靴接口\" TEXT,\n  \"外接闪光灯接口\" TEXT,\n  \"电池型号\" TEXT,\n  \"电池容量_mAh\" INTEGER,\n  \"续航张数_张\" INTEGER,\n  \"充电方式\" TEXT,\n  \"USB接口类型\" TEXT,\n  \"HDMI接口\" TEXT,\n  \"WiFi功能\" TEXT,\n  \"蓝牙功能\" TEXT,\n  \"NFC功能\" TEXT,\n  \"GPS功能\" TEXT,\n  \"防水深度_m\" REAL,\n  \"防尘防水等级\" TEXT,\n  \"机身重量_g\" INTEGER,\n  \"机身尺寸_mm\" TEXT,\n  \"机身材质\" TEXT,\n  \"内置麦克风\" TEXT,\n  \"外接麦克风接口\" TEXT,\n  \"耳机接口\" TEXT,\n  \"景深预览功能\" TEXT,\n  \"双卡槽\" TEXT,\n  \"人脸识别功能\" TEXT,\n  \"眼部对焦功能\" TEXT,\n  \"延时摄影功能\" TEXT,\n  \"HDR功能\" TEXT,\n  \"RAW格式支持\" TEXT,\n  \"保修期_年\" INTEGER,\n  \"产品净重_kg\" REAL,\n  \"原产地\" TEXT,\n  \"包装配件清单\" TEXT\n);\n\n-- electric_vehicle\nCREATE TABLE IF NOT EXISTS \"electric_vehicle\" (\n\"品牌\" TEXT,\n  \"系列\" TEXT,\n  \"型号\" TEXT,\n  \"颜色\" TEXT,\n  \"车身尺寸_mm\" TEXT,\n  \"整车重量_kg\" REAL,\n  \"最大载重_kg\" REAL,\n  \"额定电压_V\" INTEGER,\n  \"额定功率_W\" INTEGER,\n  \"峰值功率_W\" INTEGER,\n  \"电机类型\" TEXT,\n  \"电机品牌\" TEXT,\n  \"电池类型\" TEXT,\n  \"电池容量_Ah\" TEXT,\n  \"电池电压_V\" INTEGER,\n  \"续航里程_km\" REAL,\n  \"最高时速_km_h\" REAL,\n  \"充电时间_h\" TEXT,\n  \"充电器输入电压_V\" TEXT,\n  \"充电器输出电压_V\" TEXT,\n  \"轮胎规格\" TEXT,\n  \"轮胎类型\" TEXT,\n  \"前制动方式\" TEXT,\n  \"后制动方式\" TEXT,\n  \"减震类型\" TEXT,\n  \"车架材质\" TEXT,\n  \"座椅类型\" TEXT,\n  \"座椅高度_mm\" REAL,\n  \"仪表盘类型\" TEXT,\n  \"显示屏尺寸_寸\" REAL,\n  \"灯光类型\" TEXT,\n  \"前灯类型\" TEXT,\n  \"尾灯类型\" TEXT,\n  \"转向灯是否配备\" TEXT,\n  \"喇叭类型\" TEXT,\n  \"控制器类型\" TEXT,\n  \"是否支持APP互联\" TEXT,\n  \"是否配备GPS定位\" TEXT,\n  \"防盗方式\" TEXT,\n  \"是否配备USB充电口\" TEXT,\n  \"储物箱容积_L\" REAL,\n  \"脚踏板材质\" TEXT,\n  \"把手类型\" TEXT,\n  \"车把宽度_mm\" TEXT,\n  \"轴距_mm\" REAL,\n  \"爬坡角度_度\" REAL,\n  \"防水等级\" TEXT,\n  \"工作温度范围_℃\" TEXT,\n  \"是否支持倒车\" TEXT,\n  \"驱动方式\" TEXT,\n  \"档位数量\" REAL,\n  \"是否配备后视镜\" TEXT,\n  \"整车质保年限_年\" INTEGER,\n  \"电池质保年限_年\" INTEGER,\n  \"电机质保年限_年\" REAL,\n  \"产品认证\" TEXT,\n  \"执行标准\" TEXT,\n  \"上市年份\" INTEGER,\n  \"产品净重_kg\" REAL,\n  \"包装重量_kg\" REAL,\n  \"包装尺寸_mm\" TEXT,\n  \"原产地\" TEXT,\n  \"适用人群\" TEXT,\n  \"推荐身高范围_cm\" TEXT,\n  \"售后服务政策\" TEXT,\n  \"是否支持以旧换新\" TEXT,\n  \"价格_元\" INTEGER,\n  \"是否现货\" TEXT,\n  \"库存数量\" INTEGER,\n  \"轮毂材质\" TEXT\n);\n\n-- headphones\nCREATE TABLE IF NOT EXISTS \"headphones\" (\n\"品牌\" TEXT,\n  \"系列\" TEXT,\n  \"型号\" TEXT,\n  \"颜色\" TEXT,\n  \"耳机类型\" TEXT,\n  \"佩戴方式\" TEXT,\n  \"连接方式\" TEXT,\n  \"适用人群\" TEXT,\n  \"适用场景\" TEXT,\n  \"发布年份\" INTEGER,\n  \"上市日期\" TEXT,\n  \"产品状态\" TEXT,\n  \"价格_元\" INTEGER,\n  \"驱动单元直径_mm\" REAL,\n  \"驱动单元类型\" TEXT,\n  \"频响范围_Hz\" TEXT,\n  \"灵敏度_dBSPL\" INTEGER,\n  \"阻抗_Ω\" INTEGER,\n  \"最大输入功率_mW\" REAL,\n  \"总谐波失真率_%\" REAL,\n  \"信噪比_dB\" INTEGER,\n  \"声道数\" INTEGER,\n  \"声场类型\" TEXT,\n  \"主动降噪\" TEXT,\n  \"降噪深度_dB\" INTEGER,\n  \"环境声模式\" TEXT,\n  \"通话降噪\" TEXT,\n  \"无线协议\" TEXT,\n  \"蓝牙版本\" TEXT,\n  \"蓝牙芯片型号\" TEXT,\n  \"支持编解码格式\" TEXT,\n  \"无线传输距离_m\" INTEGER,\n  \"NFC功能\" TEXT,\n  \"多点连接数量\" INTEGER,\n  \"有线接口类型\" TEXT,\n  \"线缆长度_m\" REAL,\n  \"线缆材质\" TEXT,\n  \"是否可换线\" TEXT,\n  \"麦克风数量\" INTEGER,\n  \"麦克风类型\" TEXT,\n  \"麦克风频响范围_Hz\" TEXT,\n  \"麦克风灵敏度_dBV\" INTEGER,\n  \"电池容量_mAh\" INTEGER,\n  \"耳机续航时长_h\" REAL,\n  \"充电盒续航时长_h\" REAL,\n  \"充电接口类型\" TEXT,\n  \"快充支持\" TEXT,\n  \"快充时间_min\" INTEGER,\n  \"无线充电支持\" TEXT,\n  \"充电时长_h\" REAL,\n  \"耳机重量_g\" REAL,\n  \"充电盒重量_g\" REAL,\n  \"耳机尺寸\" TEXT,\n  \"充电盒尺寸\" TEXT,\n  \"耳垫材质\" TEXT,\n  \"耳垫形状\" TEXT,\n  \"头梁材质\" TEXT,\n  \"折叠设计\" TEXT,\n  \"防水防尘等级\" TEXT,\n  \"触控操作\" TEXT,\n  \"实体按键数量\" INTEGER,\n  \"语音助手支持\" TEXT,\n  \"APP支持\" TEXT,\n  \"均衡器调节\" TEXT,\n  \"空间音频支持\" TEXT,\n  \"低延迟模式\" TEXT,\n  \"游戏模式\" TEXT,\n  \"Hi_Res认证\" TEXT,\n  \"保修期_月\" INTEGER,\n  \"产品净重_g\" REAL\n);\n\n-- computer_join_config\nCREATE TABLE IF NOT EXISTS \"computer_join_config\" (\n\"配置ID\" TEXT,\n  \"笔记本ID\" TEXT,\n  \"品牌ID\" TEXT,\n  \"系列ID\" TEXT,\n  \"型号ID\" TEXT,\n  \"SKU_ID\" TEXT,\n  \"SKU编码\" TEXT,\n  \"配置版本号\" TEXT,\n  \"配置名称\" TEXT,\n  \"配置简称\" TEXT,\n  \"CPU_ID\" TEXT,\n  \"CPU品牌\" TEXT,\n  \"CPU系列\" TEXT,\n  \"CPU型号\" TEXT,\n  \"CPU核心数\" INTEGER,\n  \"CPU线程数\" INTEGER,\n  \"CPU基准频率GHz\" REAL,\n  \"CPU最高睿频GHz\" REAL,\n  \"NPU算力TOPS\" INTEGER,\n  \"核显型号\" TEXT,\n  \"独显ID\" TEXT,\n  \"独显型号\" TEXT,\n  \"独显显存类型\" TEXT,\n  \"独显显存容量GB\" INTEGER,\n  \"内存插槽数量\" INTEGER,\n  \"单条内存容量GB\" INTEGER,\n  \"内存条数量\" INTEGER,\n  \"内存总容量GB\" INTEGER,\n  \"内存频率MHz\" INTEGER,\n  \"内存可扩展标识\" TEXT,\n  \"硬盘位1类型\" TEXT,\n  \"硬盘位1容量GB\" INTEGER,\n  \"硬盘位2类型\" TEXT,\n  \"硬盘位2容量GB\" INTEGER,\n  \"RAID支持标识\" TEXT,\n  \"屏幕面板供应商\" TEXT,\n  \"屏幕色域\" TEXT,\n  \"屏幕亮度nit\" INTEGER,\n  \"屏幕响应时间ms\" INTEGER,\n  \"屏幕是否高刷\" TEXT,\n  \"屏幕是否触控\" TEXT,\n  \"摄像头规格\" TEXT,\n  \"红外摄像头标识\" TEXT,\n  \"指纹模块型号\" TEXT,\n  \"WiFi标准\" TEXT,\n  \"蓝牙芯片型号\" TEXT,\n  \"主板型号\" TEXT,\n  \"声卡型号\" TEXT,\n  \"电池芯数\" INTEGER,\n  \"电池容量Wh\" INTEGER,\n  \"适配器接口类型\" TEXT,\n  \"适配器功率W\" INTEGER,\n  \"散热风扇数量\" INTEGER,\n  \"热管数量\" INTEGER,\n  \"机身材质\" TEXT,\n  \"A面颜色\" TEXT,\n  \"C面颜色\" TEXT,\n  \"键盘布局\" TEXT,\n  \"键盘背光颜色\" TEXT,\n  \"小键盘标识\" TEXT,\n  \"预装系统版本\" TEXT,\n  \"Office预装标识\" TEXT,\n  \"包装清单版本\" TEXT,\n  \"出厂批次号\" TEXT,\n  \"生产日期\" TEXT,\n  \"配置生效日期\" TEXT,\n  \"配置失效日期\" REAL,\n  \"配置状态\" TEXT,\n  \"创建时间\" TEXT,\n  \"更新时间\" TEXT\n);\n\n-- computer_join_main\nCREATE TABLE IF NOT EXISTS \"computer_join_main\" (\n\"笔记本ID\" TEXT,\n  \"品牌ID\" TEXT,\n  \"品牌名称\" TEXT,\n  \"系列ID\" TEXT,\n  \"系列名称\" TEXT,\n  \"型号ID\" TEXT,\n  \"型号名称\" TEXT,\n  \"型号编码\" TEXT,\n  \"SKU_ID\" TEXT,\n  \"SKU编码\" TEXT,\n  \"产品标题\" TEXT,\n  \"产品副标题\" TEXT,\n  \"产品类型\" TEXT,\n  \"上市状态\" TEXT,\n  \"上市日期\" TEXT,\n  \"停产日期\" TEXT,\n  \"产品定位\" TEXT,\n  \"目标人群\" TEXT,\n  \"机身颜色\" TEXT,\n  \"外壳材质\" TEXT,\n  \"屏幕尺寸英寸\" REAL,\n  \"屏幕比例\" TEXT,\n  \"屏幕分辨率\" TEXT,\n  \"屏幕刷新率Hz\" INTEGER,\n  \"屏幕面板类型\" TEXT,\n  \"触控类型\" TEXT,\n  \"处理器品牌\" TEXT,\n  \"处理器系列\" TEXT,\n  \"处理器型号\" TEXT,\n  \"显卡类型\" TEXT,\n  \"显卡品牌\" TEXT,\n  \"显卡型号\" TEXT,\n  \"显存容量GB\" INTEGER,\n  \"内存类型\" TEXT,\n  \"标配内存GB\" INTEGER,\n  \"最大内存GB\" INTEGER,\n  \"硬盘类型\" TEXT,\n  \"标配硬盘容量GB\" INTEGER,\n  \"扩展硬盘槽数量\" INTEGER,\n  \"操作系统\" TEXT,\n  \"无线网卡型号\" TEXT,\n  \"蓝牙版本\" REAL,\n  \"电池容量Wh\" INTEGER,\n  \"电源适配器功率W\" INTEGER,\n  \"机身重量kg\" REAL,\n  \"机身厚度mm\" INTEGER,\n  \"长度mm\" INTEGER,\n  \"宽度mm\" INTEGER,\n  \"键盘类型\" TEXT,\n  \"背光键盘标识\" TEXT,\n  \"指纹识别标识\" TEXT,\n  \"摄像头像素\" TEXT,\n  \"麦克风数量\" INTEGER,\n  \"扬声器数量\" INTEGER,\n  \"USB_A接口数量\" INTEGER,\n  \"USB_C接口数量\" INTEGER,\n  \"雷电接口数量\" INTEGER,\n  \"HDMI接口数量\" INTEGER,\n  \"RJ45接口数量\" INTEGER,\n  \"音频接口数量\" INTEGER,\n  \"售后政策类型\" TEXT,\n  \"保修年限\" INTEGER,\n  \"官方指导价\" INTEGER,\n  \"币种\" TEXT,\n  \"供应商ID\" TEXT,\n  \"供应商名称\" TEXT,\n  \"产地国家\" TEXT,\n  \"创建时间\" TEXT,\n  \"更新时间\" TEXT,\n  \"数据状态\" TEXT\n);\n\n-- computer_join_price\nCREATE TABLE IF NOT EXISTS \"computer_join_price\" (\n\"交易记录ID\" TEXT,\n  \"笔记本ID\" TEXT,\n  \"品牌ID\" TEXT,\n  \"系列ID\" TEXT,\n  \"型号ID\" TEXT,\n  \"SKU_ID\" TEXT,\n  \"配置ID\" TEXT,\n  \"渠道ID\" TEXT,\n  \"渠道名称\" TEXT,\n  \"平台ID\" TEXT,\n  \"平台名称\" TEXT,\n  \"门店ID\" TEXT,\n  \"门店名称\" TEXT,\n  \"仓库ID\" TEXT,\n  \"仓库名称\" TEXT,\n  \"区域ID\" TEXT,\n  \"区域名称\" TEXT,\n  \"城市ID\" TEXT,\n  \"城市名称\" TEXT,\n  \"业务日期\" TEXT,\n  \"年\" INTEGER,\n  \"月\" INTEGER,\n  \"日\" INTEGER,\n  \"币种\" TEXT,\n  \"官方指导价\" INTEGER,\n  \"吊牌价\" INTEGER,\n  \"日常销售价\" INTEGER,\n  \"活动销售价\" INTEGER,\n  \"券后价\" INTEGER,\n  \"成交均价\" INTEGER,\n  \"最低成交价\" INTEGER,\n  \"最高成交价\" INTEGER,\n  \"采购价\" INTEGER,\n  \"税前成本价\" INTEGER,\n  \"含税成本价\" INTEGER,\n  \"毛利额\" INTEGER,\n  \"毛利率\" REAL,\n  \"期初库存量\" INTEGER,\n  \"入库量\" INTEGER,\n  \"出库量\" INTEGER,\n  \"调拨入库量\" INTEGER,\n  \"调拨出库量\" INTEGER,\n  \"锁定库存量\" INTEGER,\n  \"可售库存量\" INTEGER,\n  \"在途库存量\" INTEGER,\n  \"期末库存量\" INTEGER,\n  \"当日销量\" INTEGER,\n  \"当日销售额\" INTEGER,\n  \"当日退款量\" INTEGER,\n  \"当日退款额\" INTEGER,\n  \"当日下单量\" INTEGER,\n  \"当日支付订单量\" INTEGER,\n  \"当日取消订单量\" INTEGER,\n  \"累计销量\" INTEGER,\n  \"累计销售额\" INTEGER,\n  \"库存周转天数\" INTEGER,\n  \"库存状态\" TEXT,\n  \"促销活动ID\" TEXT,\n  \"促销活动名称\" TEXT,\n  \"促销开始时间\" TEXT,\n  \"促销结束时间\" TEXT,\n  \"是否主推\" TEXT,\n  \"是否现货\" TEXT,\n  \"是否预售\" TEXT,\n  \"预计发货时效天\" INTEGER,\n  \"数据来源系统\" TEXT,\n  \"同步批次号\" TEXT,\n  \"记录状态\" TEXT,\n  \"创建时间\" TEXT,\n  \"更新时间\" TEXT\n);\n\n-- laptop\nCREATE TABLE IF NOT EXISTS \"laptop\" (\n\"品牌\" TEXT,\n  \"系列\" TEXT,\n  \"型号\" TEXT,\n  \"颜色\" TEXT,\n  \"价格_元\" REAL,\n  \"上市日期\" TEXT,\n  \"操作系统\" TEXT,\n  \"处理器品牌\" TEXT,\n  \"处理器型号\" TEXT,\n  \"处理器核心数\" INTEGER,\n  \"处理器线程数\" INTEGER,\n  \"处理器基础频率_GHz\" REAL,\n  \"处理器睿频频率_GHz\" REAL,\n  \"处理器缓存_MB\" REAL,\n  \"内存容量_GB\" INTEGER,\n  \"内存类型\" TEXT,\n  \"内存频率_MHz\" INTEGER,\n  \"内存插槽数\" INTEGER,\n  \"最大支持内存_GB\" INTEGER,\n  \"硬盘容量_GB\" INTEGER,\n  \"硬盘类型\" TEXT,\n  \"硬盘接口类型\" TEXT,\n  \"是否支持硬盘扩展\" TEXT,\n  \"屏幕尺寸_英寸\" REAL,\n  \"屏幕分辨率\" TEXT,\n  \"屏幕刷新率_Hz\" INTEGER,\n  \"屏幕面板类型\" TEXT,\n  \"屏幕色域\" TEXT,\n  \"屏幕亮度_nits\" INTEGER,\n  \"是否触控屏\" TEXT,\n  \"是否防眩光\" TEXT,\n  \"独立显卡品牌\" TEXT,\n  \"独立显卡型号\" TEXT,\n  \"显存容量_GB\" INTEGER,\n  \"显存类型\" TEXT,\n  \"核心显卡型号\" TEXT,\n  \"电池容量_Wh\" REAL,\n  \"续航时间_小时\" REAL,\n  \"充电功率_W\" INTEGER,\n  \"是否支持快充\" TEXT,\n  \"整机重量_kg\" REAL,\n  \"机身厚度_mm\" REAL,\n  \"机身材质\" TEXT,\n  \"键盘类型\" TEXT,\n  \"是否背光键盘\" TEXT,\n  \"触控板类型\" TEXT,\n  \"USB_A接口数量\" INTEGER,\n  \"USB_C接口数量\" INTEGER,\n  \"HDMI接口数量\" INTEGER,\n  \"雷电接口数量\" INTEGER,\n  \"SD卡槽\" TEXT,\n  \"35mm耳机孔\" TEXT,\n  \"无线网卡标准\" TEXT,\n  \"蓝牙版本\" TEXT,\n  \"是否支持4G\" TEXT,\n  \"是否支持5G\" TEXT,\n  \"摄像头像素_万\" INTEGER,\n  \"是否红外人脸识别\" TEXT,\n  \"是否指纹识别\" TEXT,\n  \"扬声器数量\" INTEGER,\n  \"是否支持杜比音效\" TEXT,\n  \"散热方式\" TEXT,\n  \"风扇数量\" INTEGER,\n  \"TDP功耗_W\" REAL,\n  \"整机保修年限_年\" INTEGER,\n  \"是否支持军规认证\" TEXT,\n  \"商品编码\" TEXT,\n  \"适用人群\" TEXT,\n  \"产地\" TEXT,\n  \"包装净重_kg\" REAL\n);\n\n",
+  "tables": [
+    {
+      "name": "air_conditioner",
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TCL",
+            "LG",
+            "海信"
+          ]
+        },
+        {
+          "name": "系列",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "智悦系列",
+            "ARTCOOL Gallery系列",
+            "劲冷王系列"
+          ]
+        },
+        {
+          "name": "型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "KFRd-50GW/D-MH15Bp(B1)",
+            "A12GT",
+            "KFR-26GW/E370-A3"
+          ]
+        },
+        {
+          "name": "颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "白色",
+            "镜面黑",
+            "银白色"
+          ]
+        },
+        {
+          "name": "适用面积_平方米",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            20,
+            35,
+            26
+          ]
+        },
+        {
+          "name": "能效等级",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "name": "制冷量_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            5000,
+            3500,
+            2600
+          ]
+        },
+        {
+          "name": "制热量_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            5500,
+            4000,
+            2800
+          ]
+        },
+        {
+          "name": "额定功率_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1680,
+            1200,
+            900
+          ]
+        },
+        {
+          "name": "电源电压_V",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            220,
+            380
+          ]
+        },
+        {
+          "name": "电源频率_Hz",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            50
+          ]
+        },
+        {
+          "name": "电源相数",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "单相",
+            "三相"
+          ]
+        },
+        {
+          "name": "制冷功率_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1550,
+            1050,
+            850
+          ]
+        },
+        {
+          "name": "制热功率_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1650,
+            1150,
+            950
+          ]
+        },
+        {
+          "name": "循环风量_立方米每小时",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            900,
+            600,
+            450
+          ]
+        },
+        {
+          "name": "噪音_dB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            38,
+            22,
+            26
+          ]
+        },
+        {
+          "name": "室内机尺寸",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "1050×220×320",
+            "850×60×850",
+            "790×195×285"
+          ]
+        },
+        {
+          "name": "室外机尺寸",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "880×350×680",
+            "880×320×638",
+            "780×300×560"
+          ]
+        },
+        {
+          "name": "室内机重量_kg",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "12",
+            "14",
+            "9"
+          ]
+        },
+        {
+          "name": "室外机重量_kg",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            38,
+            36,
+            28
+          ]
+        },
+        {
+          "name": "安装方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "壁挂式",
+            "嵌入式",
+            "机组落地式"
+          ]
+        },
+        {
+          "name": "出风口数量",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "1",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "name": "空调类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "冷暖型",
+            "单冷型"
+          ]
+        },
+        {
+          "name": "变频类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "直流变频",
+            "定频",
+            "全直流变频"
+          ]
+        },
+        {
+          "name": "冷媒类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "R32",
+            "R134a",
+            "R410A"
+          ]
+        },
+        {
+          "name": "管道长度_m",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            5,
+            3,
+            30
+          ]
+        },
+        {
+          "name": "最大管道长度_m",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            25,
+            15,
+            20
+          ]
+        },
+        {
+          "name": "最大高度差_m",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            15,
+            10,
+            25
+          ]
+        },
+        {
+          "name": "压缩机品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TCL",
+            "LG",
+            "海信日立"
+          ]
+        },
+        {
+          "name": "压缩机类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "转子式",
+            "双转子变频压缩机",
+            "直流变频转子式"
+          ]
+        },
+        {
+          "name": "过滤网类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "可拆洗过滤网",
+            "PM2.5高效过滤网",
+            "尼龙网"
+          ]
+        },
+        {
+          "name": "自清洁功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "除湿量_升每小时",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2.5",
+            "1.5",
+            "1.2"
+          ]
+        },
+        {
+          "name": "除湿功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "加湿功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "空气净化功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "负离子功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "WiFi控制",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "智能控制",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "语音控制",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "定时功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "睡眠模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "节能模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "自动运行模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "制热最低温度_℃",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            -15,
+            -7,
+            0
+          ]
+        },
+        {
+          "name": "制冷最高温度_℃",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            43,
+            50,
+            45
+          ]
+        },
+        {
+          "name": "适用电压范围_V",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "198~242",
+            "342~418"
+          ]
+        },
+        {
+          "name": "防护等级",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "IPX4",
+            "IP54"
+          ]
+        },
+        {
+          "name": "室外机防腐等级",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "C3",
+            "C4"
+          ]
+        },
+        {
+          "name": "适用气候类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "T1"
+          ]
+        },
+        {
+          "name": "年耗电量_kWh",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            820,
+            248,
+            168000
+          ]
+        },
+        {
+          "name": "能效比_制冷",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            3.6,
+            3.64,
+            3.06
+          ]
+        },
+        {
+          "name": "能效比_制热",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            3.8,
+            2.95,
+            4
+          ]
+        },
+        {
+          "name": "制冷剂充注量_kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1.1,
+            0.85,
+            0.75
+          ]
+        },
+        {
+          "name": "连接管规格",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "φ6.35/φ12.7",
+            "液管6.35mm/气管9.52mm",
+            "液管φ6.35mm、气管φ9.52mm"
+          ]
+        },
+        {
+          "name": "电源线长度_m",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1.5,
+            3,
+            5
+          ]
+        },
+        {
+          "name": "遥控器类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "红外遥控器",
+            "有线控制器",
+            "红外线遥控器"
+          ]
+        },
+        {
+          "name": "显示屏类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "LED显示屏",
+            "LED隐藏式显示屏",
+            "LCD触摸屏"
+          ]
+        },
+        {
+          "name": "风速档位数",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "5",
+            "0"
+          ]
+        },
+        {
+          "name": "摆风方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "上下左右自动摆风",
+            "上下自动摆风",
+            "自动左右摆风"
+          ]
+        },
+        {
+          "name": "导风板数量",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "1",
+            "4",
+            "0"
+          ]
+        },
+        {
+          "name": "室内机颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "白色",
+            "镜面黑",
+            "银白色"
+          ]
+        },
+        {
+          "name": "室外机颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "白色",
+            "银灰色"
+          ]
+        },
+        {
+          "name": "保修年限_年",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            3,
+            2
+          ]
+        },
+        {
+          "name": "压缩机保修年限_年",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            10,
+            5
+          ]
+        },
+        {
+          "name": "产品认证",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CCC认证、能效认证",
+            "CCC认证、能效认证、韩国KC认证",
+            "CCC认证、能效认证、ISO9001认证"
+          ]
+        },
+        {
+          "name": "执行标准",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "GB/T 7725-2022、GB 21455-2019",
+            "GB/T 18430.1-2007、GB 19577-2015",
+            "GB/T 18836-2017、GB 19576-2019"
+          ]
+        },
+        {
+          "name": "生产日期",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2024-03",
+            "2023-06"
+          ]
+        },
+        {
+          "name": "上市年份",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2024,
+            2023
+          ]
+        },
+        {
+          "name": "适用场景",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "客厅、卧室、办公室",
+            "客厅、卧室、书房",
+            "卧室、书房、小客厅"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "computer_join_config",
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "配置ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CFG000001",
+            "CFG000002",
+            "CFG000003"
+          ]
+        },
+        {
+          "name": "笔记本ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "NB000001",
+            "NB000002",
+            "NB000003"
+          ]
+        },
+        {
+          "name": "品牌ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "BR000001",
+            "BR000002",
+            "BR000003"
+          ]
+        },
+        {
+          "name": "系列ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SE000001",
+            "SE000002",
+            "SE000003"
+          ]
+        },
+        {
+          "name": "型号ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "MO000001",
+            "MO000002",
+            "MO000003"
+          ]
+        },
+        {
+          "name": "SKU_ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SKU000001",
+            "SKU000002",
+            "SKU000003"
+          ]
+        },
+        {
+          "name": "SKU编码",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "LAP-000001",
+            "LAP-000002",
+            "LAP-000003"
+          ]
+        },
+        {
+          "name": "配置版本号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "V1"
+          ]
+        },
+        {
+          "name": "配置名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TravelMate B311R-31 64GB/1024GB",
+            "340s G8 Core i3 24GB/512GB",
+            "XMA2001-GN 32GB/1024GB"
+          ]
+        },
+        {
+          "name": "配置简称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "64+1024",
+            "24+512",
+            "32+1024"
+          ]
+        },
+        {
+          "name": "CPU_ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CPU-AMD-8845HS",
+            "CPU-INT-13420H",
+            "CPU-AMD-8945HS"
+          ]
+        },
+        {
+          "name": "CPU品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "AMD",
+            "Intel"
+          ]
+        },
+        {
+          "name": "CPU系列",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "锐龙 7",
+            "Core i5",
+            "锐龙 9"
+          ]
+        },
+        {
+          "name": "CPU型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "8845HS",
+            "i5-13420H",
+            "8945HS"
+          ]
+        },
+        {
+          "name": "CPU核心数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            8,
+            16
+          ]
+        },
+        {
+          "name": "CPU线程数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            16,
+            12,
+            22
+          ]
+        },
+        {
+          "name": "CPU基准频率GHz",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            3.8,
+            2.1,
+            4
+          ]
+        },
+        {
+          "name": "CPU最高睿频GHz",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            5.1,
+            4.6,
+            5.2
+          ]
+        },
+        {
+          "name": "NPU算力TOPS",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            16,
+            0,
+            11
+          ]
+        },
+        {
+          "name": "核显型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Radeon 780M",
+            "Intel UHD Graphics",
+            "Intel Arc Graphics"
+          ]
+        },
+        {
+          "name": "独显ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "GPU-NV-RTX4050",
+            "GPU-NV-RTX4060"
+          ]
+        },
+        {
+          "name": "独显型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "GeForce RTX 4050",
+            "GeForce RTX 4060"
+          ]
+        },
+        {
+          "name": "独显显存类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "GDDR6"
+          ]
+        },
+        {
+          "name": "独显显存容量GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            6,
+            8
+          ]
+        },
+        {
+          "name": "内存插槽数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2
+          ]
+        },
+        {
+          "name": "单条内存容量GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            32,
+            12,
+            16
+          ]
+        },
+        {
+          "name": "内存条数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2
+          ]
+        },
+        {
+          "name": "内存总容量GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            64,
+            24,
+            32
+          ]
+        },
+        {
+          "name": "内存频率MHz",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            5600,
+            6400
+          ]
+        },
+        {
+          "name": "内存可扩展标识",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "硬盘位1类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "M.2 NVMe PCIe 4.0"
+          ]
+        },
+        {
+          "name": "硬盘位1容量GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1024,
+            512,
+            2048
+          ]
+        },
+        {
+          "name": "硬盘位2类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "M.2 NVMe PCIe 4.0"
+          ]
+        },
+        {
+          "name": "硬盘位2容量GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0
+          ]
+        },
+        {
+          "name": "RAID支持标识",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "屏幕面板供应商",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "群创",
+            "京东方",
+            "友达"
+          ]
+        },
+        {
+          "name": "屏幕色域",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "100% DCI-P3",
+            "100% sRGB"
+          ]
+        },
+        {
+          "name": "屏幕亮度nit",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            500,
+            300,
+            350
+          ]
+        },
+        {
+          "name": "屏幕响应时间ms",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            3,
+            8,
+            5
+          ]
+        },
+        {
+          "name": "屏幕是否高刷",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "屏幕是否触控",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否"
+          ]
+        },
+        {
+          "name": "摄像头规格",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "1080P",
+            "720P",
+            "1080P IR"
+          ]
+        },
+        {
+          "name": "红外摄像头标识",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "指纹模块型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "FP-319",
+            "FP-463",
+            "FP-112"
+          ]
+        },
+        {
+          "name": "WiFi标准",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Wi-Fi 6E",
+            "Wi-Fi 7",
+            "Wi-Fi 6"
+          ]
+        },
+        {
+          "name": "蓝牙芯片型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Intel AX211",
+            "MediaTek MT7922",
+            "Intel BE200"
+          ]
+        },
+        {
+          "name": "主板型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "MB-AMD-325",
+            "MB-INT-424",
+            "MB-AMD-120"
+          ]
+        },
+        {
+          "name": "声卡型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Realtek ALC256",
+            "Realtek ALC3306",
+            "Nahimic Audio"
+          ]
+        },
+        {
+          "name": "电池芯数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            4,
+            6,
+            3
+          ]
+        },
+        {
+          "name": "电池容量Wh",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            75,
+            70,
+            60
+          ]
+        },
+        {
+          "name": "适配器接口类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Slim Tip",
+            "USB-C",
+            "圆口"
+          ]
+        },
+        {
+          "name": "适配器功率W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            90,
+            230,
+            100
+          ]
+        },
+        {
+          "name": "散热风扇数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            1
+          ]
+        },
+        {
+          "name": "热管数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            5,
+            4,
+            2
+          ]
+        },
+        {
+          "name": "机身材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "镁铝合金",
+            "铝合金",
+            "复合材质"
+          ]
+        },
+        {
+          "name": "A面颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "月光银",
+            "曜石黑",
+            "星河蓝"
+          ]
+        },
+        {
+          "name": "C面颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "月光银",
+            "曜石黑",
+            "星河蓝"
+          ]
+        },
+        {
+          "name": "键盘布局",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "标准布局",
+            "全尺寸布局",
+            "紧凑布局"
+          ]
+        },
+        {
+          "name": "键盘背光颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "四色背光",
+            "白色",
+            "单区RGB"
+          ]
+        },
+        {
+          "name": "小键盘标识",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "预装系统版本",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Windows 11 家庭版",
+            "Windows 11 专业版",
+            "Windows 11 家庭中文版"
+          ]
+        },
+        {
+          "name": "Office预装标识",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "包装清单版本",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "标准版"
+          ]
+        },
+        {
+          "name": "出厂批次号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "BATCH-7297",
+            "BATCH-7216",
+            "BATCH-6216"
+          ]
+        },
+        {
+          "name": "生产日期",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2024-09-05",
+            "2025-05-26",
+            "2023-04-30"
+          ]
+        },
+        {
+          "name": "配置生效日期",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2024-09-20",
+            "2025-06-10",
+            "2023-05-15"
+          ]
+        },
+        {
+          "name": "配置失效日期",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": []
+        },
+        {
+          "name": "配置状态",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "有效",
+            "冻结"
+          ]
+        },
+        {
+          "name": "创建时间",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-01-01 09:07:00",
+            "2025-01-01 09:14:00",
+            "2025-01-01 09:21:00"
+          ]
+        },
+        {
+          "name": "更新时间",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-01-28 09:07:00",
+            "2025-01-31 09:14:00",
+            "2025-02-01 09:21:00"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "computer_join_main",
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "笔记本ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "NB000001",
+            "NB000002",
+            "NB000003"
+          ]
+        },
+        {
+          "name": "品牌ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "BR000001",
+            "BR000002",
+            "BR000003"
+          ]
+        },
+        {
+          "name": "品牌名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "宏碁",
+            "惠普",
+            "小米"
+          ]
+        },
+        {
+          "name": "系列ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SE000001",
+            "SE000002",
+            "SE000003"
+          ]
+        },
+        {
+          "name": "系列名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TravelMate",
+            "HP 340s",
+            "小米笔记本14"
+          ]
+        },
+        {
+          "name": "型号ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "MO000001",
+            "MO000002",
+            "MO000003"
+          ]
+        },
+        {
+          "name": "型号名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TravelMate B311R-31",
+            "340s G8 Core i3",
+            "XMA2001-GN"
+          ]
+        },
+        {
+          "name": "型号编码",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "MDL-000001",
+            "MDL-000002",
+            "MDL-000003"
+          ]
+        },
+        {
+          "name": "SKU_ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SKU000001",
+            "SKU000002",
+            "SKU000003"
+          ]
+        },
+        {
+          "name": "SKU编码",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "LAP-000001",
+            "LAP-000002",
+            "LAP-000003"
+          ]
+        },
+        {
+          "name": "产品标题",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "宏碁 TravelMate B311R-31 笔记本电脑",
+            "惠普 340s G8 Core i3 笔记本电脑",
+            "小米 XMA2001-GN 笔记本电脑"
+          ]
+        },
+        {
+          "name": "产品副标题",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "电竞娱乐 旗舰款",
+            "商务差旅 旗舰款",
+            "内容创作 主流款"
+          ]
+        },
+        {
+          "name": "产品类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "创作本",
+            "轻薄本",
+            "商务本"
+          ]
+        },
+        {
+          "name": "上市状态",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "停产",
+            "在售",
+            "新品"
+          ]
+        },
+        {
+          "name": "上市日期",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2024-09-20",
+            "2025-06-10",
+            "2023-05-15"
+          ]
+        },
+        {
+          "name": "停产日期",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-07-14",
+            "2026-03-16",
+            "2024-12-22"
+          ]
+        },
+        {
+          "name": "产品定位",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "电竞娱乐",
+            "商务差旅",
+            "内容创作"
+          ]
+        },
+        {
+          "name": "目标人群",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "学生人群",
+            "企业采购",
+            "职场白领"
+          ]
+        },
+        {
+          "name": "机身颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "月光银",
+            "曜石黑",
+            "星河蓝"
+          ]
+        },
+        {
+          "name": "外壳材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "镁铝合金",
+            "铝合金",
+            "复合材质"
+          ]
+        },
+        {
+          "name": "屏幕尺寸英寸",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            16,
+            14,
+            15.6
+          ]
+        },
+        {
+          "name": "屏幕比例",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "16:10",
+            "16:9"
+          ]
+        },
+        {
+          "name": "屏幕分辨率",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2560x1600",
+            "1920x1200",
+            "2560x1440"
+          ]
+        },
+        {
+          "name": "屏幕刷新率Hz",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            240,
+            60,
+            165
+          ]
+        },
+        {
+          "name": "屏幕面板类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Mini LED",
+            "IPS",
+            "OLED"
+          ]
+        },
+        {
+          "name": "触控类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否"
+          ]
+        },
+        {
+          "name": "处理器品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "AMD",
+            "Intel"
+          ]
+        },
+        {
+          "name": "处理器系列",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "锐龙 7",
+            "Core i5",
+            "锐龙 9"
+          ]
+        },
+        {
+          "name": "处理器型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "8845HS",
+            "i5-13420H",
+            "8945HS"
+          ]
+        },
+        {
+          "name": "显卡类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "集成显卡",
+            "独立显卡"
+          ]
+        },
+        {
+          "name": "显卡品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "AMD",
+            "NVIDIA",
+            "Intel"
+          ]
+        },
+        {
+          "name": "显卡型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Radeon 780M",
+            "GeForce RTX 4050",
+            "Intel Arc Graphics"
+          ]
+        },
+        {
+          "name": "显存容量GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            6,
+            8
+          ]
+        },
+        {
+          "name": "内存类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "DDR5",
+            "LPDDR5X"
+          ]
+        },
+        {
+          "name": "标配内存GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            64,
+            24,
+            32
+          ]
+        },
+        {
+          "name": "最大内存GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            64,
+            24,
+            32
+          ]
+        },
+        {
+          "name": "硬盘类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SSD"
+          ]
+        },
+        {
+          "name": "标配硬盘容量GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1024,
+            512,
+            2048
+          ]
+        },
+        {
+          "name": "扩展硬盘槽数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "name": "操作系统",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Windows 11 家庭版",
+            "Windows 11 专业版",
+            "Windows 11 家庭中文版"
+          ]
+        },
+        {
+          "name": "无线网卡型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Intel AX211",
+            "MediaTek MT7922",
+            "Intel BE200"
+          ]
+        },
+        {
+          "name": "蓝牙版本",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            5.3,
+            5.2,
+            5.4
+          ]
+        },
+        {
+          "name": "电池容量Wh",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            75,
+            70,
+            60
+          ]
+        },
+        {
+          "name": "电源适配器功率W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            90,
+            230,
+            100
+          ]
+        },
+        {
+          "name": "机身重量kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1.36,
+            2.69,
+            1.15
+          ]
+        },
+        {
+          "name": "机身厚度mm",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            26,
+            24,
+            23
+          ]
+        },
+        {
+          "name": "长度mm",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            305,
+            354,
+            346
+          ]
+        },
+        {
+          "name": "宽度mm",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            252,
+            236,
+            212
+          ]
+        },
+        {
+          "name": "键盘类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "电竞RGB键盘",
+            "全尺寸背光键盘",
+            "孤岛式键盘"
+          ]
+        },
+        {
+          "name": "背光键盘标识",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "指纹识别标识",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "摄像头像素",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "1080P",
+            "720P",
+            "1080P IR"
+          ]
+        },
+        {
+          "name": "麦克风数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            3
+          ]
+        },
+        {
+          "name": "扬声器数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            4
+          ]
+        },
+        {
+          "name": "USB_A接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "name": "USB_C接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            1
+          ]
+        },
+        {
+          "name": "雷电接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "name": "HDMI接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            2
+          ]
+        },
+        {
+          "name": "RJ45接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "音频接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1
+          ]
+        },
+        {
+          "name": "售后政策类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "全国联保",
+            "全国联保+上门",
+            "整机两年保修"
+          ]
+        },
+        {
+          "name": "保修年限",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "name": "官方指导价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            13899,
+            12799,
+            14799
+          ]
+        },
+        {
+          "name": "币种",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CNY"
+          ]
+        },
+        {
+          "name": "供应商ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SUP003",
+            "SUP004",
+            "SUP001"
+          ]
+        },
+        {
+          "name": "供应商名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "英业达集团",
+            "仁宝电子",
+            "广达电脑"
+          ]
+        },
+        {
+          "name": "产地国家",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "中国",
+            "越南"
+          ]
+        },
+        {
+          "name": "创建时间",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-01-01 09:07:00",
+            "2025-01-01 09:14:00",
+            "2025-01-01 09:21:00"
+          ]
+        },
+        {
+          "name": "更新时间",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-01-28 09:07:00",
+            "2025-01-31 09:14:00",
+            "2025-02-01 09:21:00"
+          ]
+        },
+        {
+          "name": "数据状态",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "冻结",
+            "有效"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "computer_join_price",
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "交易记录ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TRX-SKU000001-CH001-20250401",
+            "TRX-SKU000001-CH001-20250402",
+            "TRX-SKU000001-CH001-20250403"
+          ]
+        },
+        {
+          "name": "笔记本ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "NB000001"
+          ]
+        },
+        {
+          "name": "品牌ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "BR000001"
+          ]
+        },
+        {
+          "name": "系列ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SE000001"
+          ]
+        },
+        {
+          "name": "型号ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "MO000001"
+          ]
+        },
+        {
+          "name": "SKU_ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SKU000001"
+          ]
+        },
+        {
+          "name": "配置ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CFG000001"
+          ]
+        },
+        {
+          "name": "渠道ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CH001",
+            "CH002",
+            "CH003"
+          ]
+        },
+        {
+          "name": "渠道名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "京东自营",
+            "天猫旗舰店",
+            "线下零售"
+          ]
+        },
+        {
+          "name": "平台ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "PT001",
+            "PT002",
+            "PT003"
+          ]
+        },
+        {
+          "name": "平台名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "京东",
+            "天猫",
+            "线下门店"
+          ]
+        },
+        {
+          "name": "门店ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "STORE001",
+            "STORE002",
+            "STORE003"
+          ]
+        },
+        {
+          "name": "门店名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "京东笔记本旗舰店",
+            "品牌官方旗舰店",
+            "城市授权体验店"
+          ]
+        },
+        {
+          "name": "仓库ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "WH001",
+            "WH002",
+            "WH003"
+          ]
+        },
+        {
+          "name": "仓库名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "华北一号仓",
+            "华东中心仓",
+            "华南直营网仓"
+          ]
+        },
+        {
+          "name": "区域ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "AREA001",
+            "AREA002",
+            "AREA003"
+          ]
+        },
+        {
+          "name": "区域名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "华北",
+            "华东",
+            "华南"
+          ]
+        },
+        {
+          "name": "城市ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CITY001",
+            "CITY002",
+            "CITY003"
+          ]
+        },
+        {
+          "name": "城市名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "北京",
+            "上海",
+            "深圳"
+          ]
+        },
+        {
+          "name": "业务日期",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-04-01",
+            "2025-04-02",
+            "2025-04-03"
+          ]
+        },
+        {
+          "name": "年",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2025
+          ]
+        },
+        {
+          "name": "月",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            4
+          ]
+        },
+        {
+          "name": "日",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "name": "币种",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CNY"
+          ]
+        },
+        {
+          "name": "官方指导价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            13899
+          ]
+        },
+        {
+          "name": "吊牌价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            13899
+          ]
+        },
+        {
+          "name": "日常销售价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            12599,
+            13149,
+            12699
+          ]
+        },
+        {
+          "name": "活动销售价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            11899,
+            12399,
+            11999
+          ]
+        },
+        {
+          "name": "券后价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            11799,
+            12299,
+            11449
+          ]
+        },
+        {
+          "name": "成交均价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            11849,
+            12349,
+            11899
+          ]
+        },
+        {
+          "name": "最低成交价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            11799,
+            12299,
+            11449
+          ]
+        },
+        {
+          "name": "最高成交价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            13899
+          ]
+        },
+        {
+          "name": "采购价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            9729
+          ]
+        },
+        {
+          "name": "税前成本价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            9729
+          ]
+        },
+        {
+          "name": "含税成本价",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            10993
+          ]
+        },
+        {
+          "name": "毛利额",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            7704,
+            2712,
+            10872
+          ]
+        },
+        {
+          "name": "毛利率",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            7.22,
+            10.98,
+            7.61
+          ]
+        },
+        {
+          "name": "期初库存量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            96,
+            66,
+            105
+          ]
+        },
+        {
+          "name": "入库量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            4,
+            9,
+            23
+          ]
+        },
+        {
+          "name": "出库量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            9,
+            2,
+            15
+          ]
+        },
+        {
+          "name": "调拨入库量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "name": "调拨出库量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            7,
+            8
+          ]
+        },
+        {
+          "name": "锁定库存量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            7,
+            10,
+            2
+          ]
+        },
+        {
+          "name": "可售库存量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            85,
+            60,
+            107
+          ]
+        },
+        {
+          "name": "在途库存量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            4,
+            6,
+            2
+          ]
+        },
+        {
+          "name": "期末库存量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            92,
+            70,
+            109
+          ]
+        },
+        {
+          "name": "当日销量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            9,
+            2,
+            12
+          ]
+        },
+        {
+          "name": "当日销售额",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            106641,
+            24698,
+            142788
+          ]
+        },
+        {
+          "name": "当日退款量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "当日退款额",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            23698,
+            12349,
+            23798
+          ]
+        },
+        {
+          "name": "当日下单量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            11,
+            2,
+            13
+          ]
+        },
+        {
+          "name": "当日支付订单量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            10,
+            2,
+            13
+          ]
+        },
+        {
+          "name": "当日取消订单量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "name": "累计销量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            9,
+            11,
+            23
+          ]
+        },
+        {
+          "name": "累计销售额",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            106641,
+            131339,
+            274127
+          ]
+        },
+        {
+          "name": "库存周转天数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            7,
+            37,
+            10
+          ]
+        },
+        {
+          "name": "库存状态",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "健康"
+          ]
+        },
+        {
+          "name": "促销活动ID",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "PR6766",
+            "PR5560",
+            "PR9659"
+          ]
+        },
+        {
+          "name": "促销活动名称",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "618预热",
+            "学生开学季",
+            "品牌焕新季"
+          ]
+        },
+        {
+          "name": "促销开始时间",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-04-01 00:00:00",
+            "2025-04-02 00:00:00",
+            "2025-04-04 00:00:00"
+          ]
+        },
+        {
+          "name": "促销结束时间",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-04-01 23:59:59",
+            "2025-04-02 23:59:59",
+            "2025-04-04 23:59:59"
+          ]
+        },
+        {
+          "name": "是否主推",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "是否现货",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "是否预售",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否"
+          ]
+        },
+        {
+          "name": "预计发货时效天",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1
+          ]
+        },
+        {
+          "name": "数据来源系统",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "OMS",
+            "ERP",
+            "POS"
+          ]
+        },
+        {
+          "name": "同步批次号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SYNC-20250401-CH001",
+            "SYNC-20250402-CH001",
+            "SYNC-20250403-CH001"
+          ]
+        },
+        {
+          "name": "记录状态",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "有效",
+            "草稿"
+          ]
+        },
+        {
+          "name": "创建时间",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-01-01 09:07:00"
+          ]
+        },
+        {
+          "name": "更新时间",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2025-01-28 09:07:00"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "desktop_computer",
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "苹果",
+            "华为",
+            "华硕"
+          ]
+        },
+        {
+          "name": "系列",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "iMac M4",
+            "擎云 W",
+            "擎云 L"
+          ]
+        },
+        {
+          "name": "型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "iMac M4 8核CPU 10核GPU 24GB 512GB 紫色",
+            "W555s",
+            "擎云 L420s"
+          ]
+        },
+        {
+          "name": "处理器品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Apple",
+            "Intel"
+          ]
+        },
+        {
+          "name": "处理器型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Apple M4",
+            "Core i5-13500",
+            "Core i5-1235U"
+          ]
+        },
+        {
+          "name": "处理器核心数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            8,
+            14,
+            10
+          ]
+        },
+        {
+          "name": "处理器线程数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            8,
+            20,
+            12
+          ]
+        },
+        {
+          "name": "处理器基础频率_GHz",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            3.5,
+            2.5,
+            1.3
+          ]
+        },
+        {
+          "name": "处理器最大睿频_GHz",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            4.4,
+            4.8,
+            4.9
+          ]
+        },
+        {
+          "name": "处理器缓存_MB",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            12,
+            24,
+            8
+          ]
+        },
+        {
+          "name": "内存容量_GB",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            24,
+            16,
+            8
+          ]
+        },
+        {
+          "name": "内存类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "LPDDR5X",
+            "DDR4",
+            "DDR5"
+          ]
+        },
+        {
+          "name": "内存频率_MHz",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            7500,
+            3200,
+            2133
+          ]
+        },
+        {
+          "name": "内存插槽数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "name": "最大支持内存_GB",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            32,
+            64,
+            16
+          ]
+        },
+        {
+          "name": "硬盘类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SSD",
+            "HDD"
+          ]
+        },
+        {
+          "name": "硬盘容量_GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            1000
+          ]
+        },
+        {
+          "name": "硬盘转速_RPM",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            7200
+          ]
+        },
+        {
+          "name": "固态硬盘容量_GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            512,
+            128,
+            1000
+          ]
+        },
+        {
+          "name": "硬盘接口类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "PCIe 4.0",
+            "M.2 NVMe",
+            "M.2"
+          ]
+        },
+        {
+          "name": "硬盘数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1
+          ]
+        },
+        {
+          "name": "显卡类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "核芯显卡",
+            "集成显卡",
+            "独立显卡"
+          ]
+        },
+        {
+          "name": "显卡品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Apple",
+            "Intel",
+            "NVIDIA"
+          ]
+        },
+        {
+          "name": "显卡型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Apple M4 10核GPU",
+            "UHD Graphics 770",
+            "Intel Iris Xe Graphics"
+          ]
+        },
+        {
+          "name": "显存容量_GB",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            24,
+            0,
+            4
+          ]
+        },
+        {
+          "name": "显存类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "统一内存",
+            "共享内存",
+            "GDDR6"
+          ]
+        },
+        {
+          "name": "显卡接口",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "集成",
+            "PCIe 4.0 x16",
+            "PCIe 3.0 x16"
+          ]
+        },
+        {
+          "name": "主板芯片组",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Apple M4",
+            "Q670",
+            "Intel H610"
+          ]
+        },
+        {
+          "name": "主板品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Apple",
+            "华为定制",
+            "华硕"
+          ]
+        },
+        {
+          "name": "主板规格",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "定制一体化",
+            "Micro-ATX",
+            "Mini-ITX"
+          ]
+        },
+        {
+          "name": "电源功率_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            143,
+            180,
+            65
+          ]
+        },
+        {
+          "name": "电源认证",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无",
+            "80PLUS金牌",
+            "80PLUS铜牌"
+          ]
+        },
+        {
+          "name": "机箱类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "一体机",
+            "MATX",
+            "Mini-ITX"
+          ]
+        },
+        {
+          "name": "机箱材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "铝合金",
+            "钢",
+            "铝合金+钢"
+          ]
+        },
+        {
+          "name": "机箱颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "紫色",
+            "黑色",
+            "白色"
+          ]
+        },
+        {
+          "name": "散热方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "风冷",
+            "水冷"
+          ]
+        },
+        {
+          "name": "散热器类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "下压式风冷",
+            "塔式风冷",
+            "一体式水冷360mm"
+          ]
+        },
+        {
+          "name": "操作系统",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "macOS",
+            "Windows",
+            "Chrome OS"
+          ]
+        },
+        {
+          "name": "操作系统版本",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "macOS Sequoia",
+            "Windows 11 Pro",
+            "Chrome OS"
+          ]
+        },
+        {
+          "name": "是否预装系统",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "光驱类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无"
+          ]
+        },
+        {
+          "name": "是否含光驱",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否"
+          ]
+        },
+        {
+          "name": "网卡类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "有线+无线网卡",
+            "有线网卡"
+          ]
+        },
+        {
+          "name": "网络速率_Mbps",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1000,
+            2500
+          ]
+        },
+        {
+          "name": "无线网卡标准",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Wi-Fi 6E（802.11ax）",
+            "Wi-Fi 6（802.11ax）",
+            "Wi-Fi 5（802.11ac）"
+          ]
+        },
+        {
+          "name": "蓝牙版本",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "5.3",
+            "5.2",
+            "5.1"
+          ]
+        },
+        {
+          "name": "USB接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            4,
+            8,
+            6
+          ]
+        },
+        {
+          "name": "USB30接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "name": "USB_Type_C接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "HDMI接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            0
+          ]
+        },
+        {
+          "name": "DisplayPort接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "name": "VGA接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            1
+          ]
+        },
+        {
+          "name": "音频接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            2
+          ]
+        },
+        {
+          "name": "读卡器",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "键鼠套装是否包含",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "显示器是否包含",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "整机功耗_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            143,
+            180,
+            65
+          ]
+        },
+        {
+          "name": "产品尺寸_mm",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "547×147×461",
+            "175×175×360",
+            "220×200×60"
+          ]
+        },
+        {
+          "name": "整机重量_kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            4.5,
+            5.5,
+            2.5
+          ]
+        },
+        {
+          "name": "适用场景",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "家庭办公、创意设计、日常使用",
+            "企业办公、政务、教育",
+            "商用办公、政企采购"
+          ]
+        },
+        {
+          "name": "上市年份",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2024,
+            2023,
+            2020
+          ]
+        },
+        {
+          "name": "上市月份",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            11,
+            9,
+            6
+          ]
+        },
+        {
+          "name": "产品颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "紫色",
+            "黑色",
+            "白色"
+          ]
+        },
+        {
+          "name": "质保年限_年",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "name": "售后服务类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "全国联保、Apple Store官方售后",
+            "全国联保，上门服务",
+            "全国联保"
+          ]
+        },
+        {
+          "name": "能效等级",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Energy Star",
+            "一级能效",
+            "无"
+          ]
+        },
+        {
+          "name": "噪音等级_dB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            25,
+            28
+          ]
+        },
+        {
+          "name": "RGB灯效",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "是否支持扩展",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "商品编码",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "MQRV3CH/A",
+            "HW-QY-W555s",
+            "HUAWEI-QINGYUN-L420S"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "digital_camera",
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "宾得",
+            "Sony",
+            "小米"
+          ]
+        },
+        {
+          "name": "系列",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Optio系列",
+            "SLT-A",
+            "FA系列"
+          ]
+        },
+        {
+          "name": "型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Optio M10",
+            "SLT-A58",
+            "FA 100mm f/2.8 Macro"
+          ]
+        },
+        {
+          "name": "颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "银色",
+            "黑色",
+            "曜石黑"
+          ]
+        },
+        {
+          "name": "上市年份",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2006,
+            2013,
+            1996
+          ]
+        },
+        {
+          "name": "产品类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "卡片相机",
+            "单反相机",
+            "单反相机镜头"
+          ]
+        },
+        {
+          "name": "传感器类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CCD",
+            "CMOS",
+            "无"
+          ]
+        },
+        {
+          "name": "传感器尺寸",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "1/2.5英寸",
+            "APS-C",
+            "无"
+          ]
+        },
+        {
+          "name": "有效像素_万",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            600,
+            2010,
+            0
+          ]
+        },
+        {
+          "name": "最大分辨率",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2816×2112",
+            "5456×3632",
+            "无"
+          ]
+        },
+        {
+          "name": "光学变焦倍数_倍",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "name": "数字变焦倍数_倍",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            4,
+            1,
+            2
+          ]
+        },
+        {
+          "name": "镜头卡口类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "固定镜头",
+            "A卡口",
+            "K卡口"
+          ]
+        },
+        {
+          "name": "镜头焦距范围_mm",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "38-114",
+            "18-55",
+            "100"
+          ]
+        },
+        {
+          "name": "最大光圈",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "f/2.8-4.8",
+            "f/3.5-5.6",
+            "f/2.8"
+          ]
+        },
+        {
+          "name": "最小光圈",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "f/8",
+            "f/22",
+            "f/32"
+          ]
+        },
+        {
+          "name": "快门速度范围",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "4s-1/2000s",
+            "30s-1/4000s",
+            "无"
+          ]
+        },
+        {
+          "name": "快门类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "电子快门",
+            "机械快门、电子前帘快门",
+            "无"
+          ]
+        },
+        {
+          "name": "连拍速度_张每秒",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1.5,
+            8,
+            0
+          ]
+        },
+        {
+          "name": "ISO范围",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "64-3200",
+            "100-16000",
+            "无"
+          ]
+        },
+        {
+          "name": "自动对焦点数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            15,
+            0
+          ]
+        },
+        {
+          "name": "对焦模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "单次自动对焦、多点自动对焦",
+            "单次自动对焦、连续自动对焦、手动对焦",
+            "自动对焦、手动对焦"
+          ]
+        },
+        {
+          "name": "测光模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "多分区测光、中央重点测光、点测光",
+            "多区域测光、中央重点测光、点测光",
+            "无"
+          ]
+        },
+        {
+          "name": "曝光模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "程序自动曝光、光圈优先、快门优先、全手动、场景模式",
+            "无",
+            "光圈优先、快门优先、全手动"
+          ]
+        },
+        {
+          "name": "白平衡模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "自动白平衡、日光、阴天、荧光灯、白炽灯、自定义",
+            "自动白平衡、日光、阴天、荧光灯、白炽灯、闪光灯、自定义",
+            "无"
+          ]
+        },
+        {
+          "name": "防抖类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无",
+            "镜头光学防抖",
+            "机身五轴防抖"
+          ]
+        },
+        {
+          "name": "防抖级数_级",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            5,
+            4
+          ]
+        },
+        {
+          "name": "取景器类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无取景器",
+            "电子取景器",
+            "光学取景器"
+          ]
+        },
+        {
+          "name": "取景器分辨率_万点",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            0,
+            144,
+            369
+          ]
+        },
+        {
+          "name": "液晶屏尺寸_英寸",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            2.5,
+            2.7,
+            0
+          ]
+        },
+        {
+          "name": "液晶屏分辨率_万点",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            11.5,
+            46,
+            0
+          ]
+        },
+        {
+          "name": "屏幕是否可翻转",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "触摸屏",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "视频分辨率",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "320P",
+            "1080P",
+            "无"
+          ]
+        },
+        {
+          "name": "视频帧率_fps",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            15,
+            60,
+            0
+          ]
+        },
+        {
+          "name": "视频格式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "AVI",
+            "MP4、AVCHD",
+            "无"
+          ]
+        },
+        {
+          "name": "内置存储容量_GB",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            0.011,
+            0
+          ]
+        },
+        {
+          "name": "存储卡类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SD",
+            "SD、SDHC、SDXC、Memory Stick Duo",
+            "无"
+          ]
+        },
+        {
+          "name": "内置闪光灯",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "热靴接口",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "外接闪光灯接口",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "电池型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "D-LI8",
+            "NP-FM500H",
+            "无"
+          ]
+        },
+        {
+          "name": "电池容量_mAh",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            720,
+            1650,
+            0
+          ]
+        },
+        {
+          "name": "续航张数_张",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            150,
+            690,
+            0
+          ]
+        },
+        {
+          "name": "充电方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "随机充电器",
+            "无",
+            "更换电池"
+          ]
+        },
+        {
+          "name": "USB接口类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "USB 2.0",
+            "Micro USB",
+            "无"
+          ]
+        },
+        {
+          "name": "HDMI接口",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无",
+            "Mini HDMI",
+            "Micro HDMI"
+          ]
+        },
+        {
+          "name": "WiFi功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "蓝牙功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "NFC功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "GPS功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "防水深度_m",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            0,
+            14
+          ]
+        },
+        {
+          "name": "防尘防水等级",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无",
+            "IPX4",
+            "IPX8"
+          ]
+        },
+        {
+          "name": "机身重量_g",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            110,
+            492,
+            340
+          ]
+        },
+        {
+          "name": "机身尺寸_mm",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "88.5×58×22",
+            "128.1×96.7×79.7",
+            "73×73×98"
+          ]
+        },
+        {
+          "name": "机身材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "工程塑料",
+            "铝合金、工程塑料",
+            "镁合金、工程塑料"
+          ]
+        },
+        {
+          "name": "内置麦克风",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "外接麦克风接口",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "耳机接口",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "景深预览功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "双卡槽",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否"
+          ]
+        },
+        {
+          "name": "人脸识别功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "眼部对焦功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "延时摄影功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "HDR功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "RAW格式支持",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "保修期_年",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            2
+          ]
+        },
+        {
+          "name": "产品净重_kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            0.13,
+            0.63,
+            0.34
+          ]
+        },
+        {
+          "name": "原产地",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "日本",
+            "中国",
+            "德国"
+          ]
+        },
+        {
+          "name": "包装配件清单",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "相机机身、D-LI8锂电池、充电器、USB数据线、背带、软件光盘、使用说明书",
+            "机身×1、NP-FM500H电池×1、BC-VM10A充电器×1、肩带×1、USB连接线×1、目镜罩×1、机身盖×1、说明书×1",
+            "镜头本体、前镜头盖、后镜头盖、镜头袋、说明书、保修卡"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "electric_vehicle",
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "雅迪",
+            "雷诺",
+            "特斯拉"
+          ]
+        },
+        {
+          "name": "系列",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "悦享",
+            "Austral E-Tech",
+            "Cybertruck"
+          ]
+        },
+        {
+          "name": "型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "悦享Max",
+            "Austral E-Tech 300 Evolution",
+            "Cybertruck Long Range RWD"
+          ]
+        },
+        {
+          "name": "颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "星空黑、珍珠白、玫瑰金、天空蓝",
+            "珍珠白",
+            "深空银"
+          ]
+        },
+        {
+          "name": "车身尺寸_mm",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "1950×680×1150",
+            "1950×720×1150",
+            "5681×2199×1790"
+          ]
+        },
+        {
+          "name": "整车重量_kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            32,
+            118,
+            2995
+          ]
+        },
+        {
+          "name": "最大载重_kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            120,
+            150,
+            1134
+          ]
+        },
+        {
+          "name": "额定电压_V",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            60,
+            72,
+            400
+          ]
+        },
+        {
+          "name": "额定功率_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            500,
+            3000,
+            250000
+          ]
+        },
+        {
+          "name": "峰值功率_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1200,
+            5000,
+            340000
+          ]
+        },
+        {
+          "name": "电机类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "永磁直流无刷电机",
+            "永磁同步电机",
+            "永磁同步无刷电机"
+          ]
+        },
+        {
+          "name": "电机品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "雅迪自研",
+            "雷诺自研",
+            "Tesla"
+          ]
+        },
+        {
+          "name": "电池类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "锂离子电池",
+            "三元锂电池（NMC）",
+            "三元锂电池"
+          ]
+        },
+        {
+          "name": "电池容量_Ah",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "20",
+            "40",
+            "约340"
+          ]
+        },
+        {
+          "name": "电池电压_V",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            60,
+            72,
+            400
+          ]
+        },
+        {
+          "name": "续航里程_km",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            120,
+            547,
+            590
+          ]
+        },
+        {
+          "name": "最高时速_km_h",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            25,
+            55,
+            177
+          ]
+        },
+        {
+          "name": "充电时间_h",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "6",
+            "11",
+            "8"
+          ]
+        },
+        {
+          "name": "充电器输入电压_V",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "220",
+            "240",
+            "480"
+          ]
+        },
+        {
+          "name": "充电器输出电压_V",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "67.2",
+            "84",
+            "400"
+          ]
+        },
+        {
+          "name": "轮胎规格",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "14×2.5",
+            "120/70-12",
+            "285/65 R20"
+          ]
+        },
+        {
+          "name": "轮胎类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "真空防爆胎",
+            "全地形轮胎",
+            "低滚阻防爆轮胎"
+          ]
+        },
+        {
+          "name": "前制动方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "碟刹",
+            "液压碟刹",
+            "四活塞卡钳通风盘式制动"
+          ]
+        },
+        {
+          "name": "后制动方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "碟刹",
+            "液压碟刹",
+            "四活塞卡钳通风盘式制动"
+          ]
+        },
+        {
+          "name": "减震类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "前后双减震",
+            "前液压减震、后双弹簧减震",
+            "自适应空气悬挂"
+          ]
+        },
+        {
+          "name": "车架材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "铝合金",
+            "超硬不锈钢（30X冷轧不锈钢）",
+            "铝合金车架"
+          ]
+        },
+        {
+          "name": "座椅类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "加宽加厚一体成型座椅",
+            "双人座椅",
+            "真皮多向电动调节座椅"
+          ]
+        },
+        {
+          "name": "座椅高度_mm",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            780,
+            760,
+            965
+          ]
+        },
+        {
+          "name": "仪表盘类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TFT彩色仪表盘",
+            "LCD仪表盘"
+          ]
+        },
+        {
+          "name": "显示屏尺寸_寸",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            3.5,
+            5,
+            18.5
+          ]
+        },
+        {
+          "name": "灯光类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "LED灯"
+          ]
+        },
+        {
+          "name": "前灯类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "LED透镜大灯",
+            "LED矩阵大灯",
+            "LED自适应大灯"
+          ]
+        },
+        {
+          "name": "尾灯类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "LED尾灯"
+          ]
+        },
+        {
+          "name": "转向灯是否配备",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "喇叭类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "电子喇叭",
+            "蜗牛喇叭"
+          ]
+        },
+        {
+          "name": "控制器类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "FOC控制器",
+            "正弦波控制器"
+          ]
+        },
+        {
+          "name": "是否支持APP互联",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "是否配备GPS定位",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "防盗方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "震动报警、遥控锁车、NFC感应、远程断电",
+            "震动报警、遥控锁车、远程断电",
+            "震动报警、遥控锁车、远程断电、PIN码驾驶保护"
+          ]
+        },
+        {
+          "name": "是否配备USB充电口",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "储物箱容积_L",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            18,
+            2830,
+            60
+          ]
+        },
+        {
+          "name": "脚踏板材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "铝合金防滑踏板",
+            "不锈钢防滑踏板",
+            "铝合金防滑脚踏板"
+          ]
+        },
+        {
+          "name": "把手类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "人体工学橡胶把手",
+            "可调节铝合金把手",
+            "多功能方向盘"
+          ]
+        },
+        {
+          "name": "车把宽度_mm",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "620",
+            "680",
+            "1420"
+          ]
+        },
+        {
+          "name": "轴距_mm",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1280,
+            1350,
+            3759
+          ]
+        },
+        {
+          "name": "爬坡角度_度",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            20,
+            35,
+            30
+          ]
+        },
+        {
+          "name": "防水等级",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "IP54",
+            "IP67",
+            "IPX5"
+          ]
+        },
+        {
+          "name": "工作温度范围_℃",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "-20~45",
+            "-30~50",
+            "-30~55"
+          ]
+        },
+        {
+          "name": "是否支持倒车",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "驱动方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "后轮驱动",
+            "后轮单电机驱动",
+            "四轮驱动"
+          ]
+        },
+        {
+          "name": "档位数量",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1,
+            3
+          ]
+        },
+        {
+          "name": "是否配备后视镜",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "整车质保年限_年",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            3,
+            4,
+            2
+          ]
+        },
+        {
+          "name": "电池质保年限_年",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            8,
+            5
+          ]
+        },
+        {
+          "name": "电机质保年限_年",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            3,
+            8,
+            5
+          ]
+        },
+        {
+          "name": "产品认证",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "CCC认证、CE认证",
+            "NHTSA、FMVSS、FCC、UL",
+            "CCC认证、欧盟CE认证、ISO9001"
+          ]
+        },
+        {
+          "name": "执行标准",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "GB17761-2018",
+            "FMVSS 208/214/301",
+            "GB/T 18388-2022"
+          ]
+        },
+        {
+          "name": "上市年份",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2023,
+            2024,
+            2021
+          ]
+        },
+        {
+          "name": "产品净重_kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            32,
+            118,
+            2995
+          ]
+        },
+        {
+          "name": "包装重量_kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            36,
+            130,
+            3100
+          ]
+        },
+        {
+          "name": "包装尺寸_mm",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2050×750×1200",
+            "2050×780×1200",
+            "5900×2300×2000"
+          ]
+        },
+        {
+          "name": "原产地",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "中国天津",
+            "中国",
+            "美国德克萨斯州奥斯汀"
+          ]
+        },
+        {
+          "name": "适用人群",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "成年男女通用",
+            "成人",
+            "成年人"
+          ]
+        },
+        {
+          "name": "推荐身高范围_cm",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "155-185",
+            "160-200",
+            "155-195"
+          ]
+        },
+        {
+          "name": "售后服务政策",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "全国联保，就近网点免费上门维修",
+            "全国联保，三包服务，上门维修",
+            "4年/8万公里整车质保，8年/24万公里电池及驱动系统质保，提供远程OTA升级及上门服务"
+          ]
+        },
+        {
+          "name": "是否支持以旧换新",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是"
+          ]
+        },
+        {
+          "name": "价格_元",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            3999,
+            12800,
+            389900
+          ]
+        },
+        {
+          "name": "是否现货",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "库存数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            500,
+            50,
+            15
+          ]
+        },
+        {
+          "name": "轮毂材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "铝合金轮毂",
+            "铝合金",
+            "铸铝合金"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "headphones",
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "JBL",
+            "森海塞尔",
+            "Bose"
+          ]
+        },
+        {
+          "name": "系列",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Xtreme",
+            "PC系列",
+            "Aviation HeadSet"
+          ]
+        },
+        {
+          "name": "型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Xtreme 3 SE",
+            "PC 163D",
+            "Aviation HeadSet XEP"
+          ]
+        },
+        {
+          "name": "颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "黑色",
+            "星空黑",
+            "钛黑色"
+          ]
+        },
+        {
+          "name": "耳机类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "头戴式",
+            "入耳式",
+            "耳挂式"
+          ]
+        },
+        {
+          "name": "佩戴方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "头戴",
+            "耳挂",
+            "颈挂"
+          ]
+        },
+        {
+          "name": "连接方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "蓝牙+有线",
+            "有线",
+            "蓝牙"
+          ]
+        },
+        {
+          "name": "适用人群",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "通用",
+            "游戏玩家",
+            "航空飞行员"
+          ]
+        },
+        {
+          "name": "适用场景",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "音乐欣赏、通勤、户外",
+            "游戏",
+            "航空飞行、专业通信"
+          ]
+        },
+        {
+          "name": "发布年份",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2022,
+            2012,
+            2006
+          ]
+        },
+        {
+          "name": "上市日期",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2022-10-15",
+            "2012-06-01",
+            "2006-06-01"
+          ]
+        },
+        {
+          "name": "产品状态",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "在售",
+            "停售"
+          ]
+        },
+        {
+          "name": "价格_元",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1499,
+            699,
+            9800
+          ]
+        },
+        {
+          "name": "驱动单元直径_mm",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            50,
+            40,
+            6.8
+          ]
+        },
+        {
+          "name": "驱动单元类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "动圈",
+            "圈铁混合"
+          ]
+        },
+        {
+          "name": "频响范围_Hz",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "20-20000",
+            "15-28000",
+            "50-10000"
+          ]
+        },
+        {
+          "name": "灵敏度_dBSPL",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            100,
+            108,
+            103
+          ]
+        },
+        {
+          "name": "阻抗_Ω",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            32,
+            150,
+            16
+          ]
+        },
+        {
+          "name": "最大输入功率_mW",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            30,
+            200,
+            100
+          ]
+        },
+        {
+          "name": "总谐波失真率_%",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            0.5,
+            0.1,
+            1
+          ]
+        },
+        {
+          "name": "信噪比_dB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            80,
+            98,
+            85
+          ]
+        },
+        {
+          "name": "声道数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            8
+          ]
+        },
+        {
+          "name": "声场类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "立体声",
+            "虚拟环绕声"
+          ]
+        },
+        {
+          "name": "主动降噪",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "降噪深度_dB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            20,
+            35
+          ]
+        },
+        {
+          "name": "环境声模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "通话降噪",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "无线协议",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "蓝牙",
+            "无",
+            "蓝牙、2.4G"
+          ]
+        },
+        {
+          "name": "蓝牙版本",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "5.1",
+            "无",
+            "5.0"
+          ]
+        },
+        {
+          "name": "蓝牙芯片型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无"
+          ]
+        },
+        {
+          "name": "支持编解码格式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SBC、AAC",
+            "无",
+            "SBC、AAC、aptX、aptX HD、LDAC"
+          ]
+        },
+        {
+          "name": "无线传输距离_m",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            10,
+            0,
+            9
+          ]
+        },
+        {
+          "name": "NFC功能",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "多点连接数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "name": "有线接口类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "3.5mm",
+            "USB",
+            "6.35mm、XLR"
+          ]
+        },
+        {
+          "name": "线缆长度_m",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1.2,
+            2,
+            2.5
+          ]
+        },
+        {
+          "name": "线缆材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TPE",
+            "OFC无氧铜",
+            "无"
+          ]
+        },
+        {
+          "name": "是否可换线",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "麦克风数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "麦克风类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "MEMS麦克风",
+            "全向麦克风",
+            "动圈降噪麦克风"
+          ]
+        },
+        {
+          "name": "麦克风频响范围_Hz",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "100-8000",
+            "100-10000",
+            "无"
+          ]
+        },
+        {
+          "name": "麦克风灵敏度_dBV",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            -42,
+            -38,
+            -40
+          ]
+        },
+        {
+          "name": "电池容量_mAh",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1000,
+            0,
+            65
+          ]
+        },
+        {
+          "name": "耳机续航时长_h",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            24,
+            0,
+            30
+          ]
+        },
+        {
+          "name": "充电盒续航时长_h",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            0,
+            28,
+            22
+          ]
+        },
+        {
+          "name": "充电接口类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "USB-C",
+            "无",
+            "Micro-USB"
+          ]
+        },
+        {
+          "name": "快充支持",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "快充时间_min",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            15,
+            0,
+            10
+          ]
+        },
+        {
+          "name": "无线充电支持",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "充电时长_h",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "name": "耳机重量_g",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            270,
+            320,
+            340
+          ]
+        },
+        {
+          "name": "充电盒重量_g",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            0,
+            36,
+            46
+          ]
+        },
+        {
+          "name": "耳机尺寸",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "185x165x80",
+            "195x175x85",
+            "200x180x90"
+          ]
+        },
+        {
+          "name": "充电盒尺寸",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无",
+            "58.5x45.2x28.6",
+            "66x35x29"
+          ]
+        },
+        {
+          "name": "耳垫材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "蛋白皮",
+            "人造皮革",
+            "蛋白质皮革"
+          ]
+        },
+        {
+          "name": "耳垫形状",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "椭圆形包耳",
+            "椭圆形",
+            "圆形"
+          ]
+        },
+        {
+          "name": "头梁材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "钢+塑料",
+            "钢制头梁+塑料外壳",
+            "不锈钢+橡胶"
+          ]
+        },
+        {
+          "name": "折叠设计",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "防水防尘等级",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "IPX5",
+            "无",
+            "IPX7"
+          ]
+        },
+        {
+          "name": "触控操作",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "实体按键数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            4,
+            2,
+            3
+          ]
+        },
+        {
+          "name": "语音助手支持",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "APP支持",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "均衡器调节",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "空间音频支持",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "低延迟模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "游戏模式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "Hi_Res认证",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "保修期_月",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            12,
+            24
+          ]
+        },
+        {
+          "name": "产品净重_g",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            270,
+            320,
+            340
+          ]
+        }
+      ]
+    },
+    {
+      "name": "laptop",
+      "row_count": 20,
+      "columns": [
+        {
+          "name": "品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "宏碁",
+            "惠普",
+            "小米"
+          ]
+        },
+        {
+          "name": "系列",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TravelMate",
+            "HP 340s",
+            "小米笔记本14"
+          ]
+        },
+        {
+          "name": "型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "TravelMate B311R-31",
+            "340s G8 Core i3",
+            "XMA2001-GN"
+          ]
+        },
+        {
+          "name": "颜色",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "深灰蓝",
+            "银色",
+            "星空灰"
+          ]
+        },
+        {
+          "name": "价格_元",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            3299,
+            4299,
+            3999
+          ]
+        },
+        {
+          "name": "上市日期",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "2021-06-15",
+            "2021-09-01",
+            "2020-12-01"
+          ]
+        },
+        {
+          "name": "操作系统",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Windows 11 Home",
+            "Windows 10 Home",
+            "Windows 11 Pro"
+          ]
+        },
+        {
+          "name": "处理器品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Intel",
+            "AMD",
+            "Qualcomm"
+          ]
+        },
+        {
+          "name": "处理器型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Celeron N4500",
+            "Core i3-1115G4",
+            "Core i5-10210U"
+          ]
+        },
+        {
+          "name": "处理器核心数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            4,
+            10
+          ]
+        },
+        {
+          "name": "处理器线程数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            4,
+            8
+          ]
+        },
+        {
+          "name": "处理器基础频率_GHz",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1.1,
+            3,
+            1.6
+          ]
+        },
+        {
+          "name": "处理器睿频频率_GHz",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            2.8,
+            4.1,
+            4.2
+          ]
+        },
+        {
+          "name": "处理器缓存_MB",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            4,
+            6,
+            12
+          ]
+        },
+        {
+          "name": "内存容量_GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            4,
+            8,
+            16
+          ]
+        },
+        {
+          "name": "内存类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "LPDDR4X",
+            "DDR4",
+            "LPDDR5"
+          ]
+        },
+        {
+          "name": "内存频率_MHz",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2933,
+            3200,
+            5200
+          ]
+        },
+        {
+          "name": "内存插槽数",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "name": "最大支持内存_GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            8,
+            16,
+            64
+          ]
+        },
+        {
+          "name": "硬盘容量_GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            128,
+            256,
+            512
+          ]
+        },
+        {
+          "name": "硬盘类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "SSD"
+          ]
+        },
+        {
+          "name": "硬盘接口类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "M.2 SATA",
+            "PCIe NVMe",
+            "eMMC"
+          ]
+        },
+        {
+          "name": "是否支持硬盘扩展",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "屏幕尺寸_英寸",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            11.6,
+            14,
+            16
+          ]
+        },
+        {
+          "name": "屏幕分辨率",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "1366×768",
+            "1920×1080",
+            "2560×1600"
+          ]
+        },
+        {
+          "name": "屏幕刷新率_Hz",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            60,
+            120,
+            144
+          ]
+        },
+        {
+          "name": "屏幕面板类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "IPS",
+            "AMOLED",
+            "OLED"
+          ]
+        },
+        {
+          "name": "屏幕色域",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "sRGB 45%",
+            "sRGB 100%",
+            "DCI-P3 99%"
+          ]
+        },
+        {
+          "name": "屏幕亮度_nits",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            250,
+            300,
+            400
+          ]
+        },
+        {
+          "name": "是否触控屏",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "是否防眩光",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "独立显卡品牌",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无",
+            "NVIDIA",
+            "AMD"
+          ]
+        },
+        {
+          "name": "独立显卡型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无",
+            "GeForce MX350",
+            "RTX 3050"
+          ]
+        },
+        {
+          "name": "显存容量_GB",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "name": "显存类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "无",
+            "GDDR5",
+            "GDDR6"
+          ]
+        },
+        {
+          "name": "核心显卡型号",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Intel UHD Graphics 600",
+            "Intel UHD Graphics",
+            "Intel UHD Graphics 620"
+          ]
+        },
+        {
+          "name": "电池容量_Wh",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            36,
+            41,
+            46
+          ]
+        },
+        {
+          "name": "续航时间_小时",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            10,
+            8,
+            15
+          ]
+        },
+        {
+          "name": "充电功率_W",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            45,
+            65,
+            120
+          ]
+        },
+        {
+          "name": "是否支持快充",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "整机重量_kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1.35,
+            1.55,
+            1.95
+          ]
+        },
+        {
+          "name": "机身厚度_mm",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            19.9,
+            15.9,
+            16.8
+          ]
+        },
+        {
+          "name": "机身材质",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "工程塑料",
+            "铝合金",
+            "镁铝合金"
+          ]
+        },
+        {
+          "name": "键盘类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "剪刀脚键盘",
+            "虚拟触控键盘"
+          ]
+        },
+        {
+          "name": "是否背光键盘",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "触控板类型",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "塑料触控板",
+            "玻璃触控板",
+            "haptic触控板"
+          ]
+        },
+        {
+          "name": "USB_A接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            1,
+            3
+          ]
+        },
+        {
+          "name": "USB_C接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            2
+          ]
+        },
+        {
+          "name": "HDMI接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            0
+          ]
+        },
+        {
+          "name": "雷电接口数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "name": "SD卡槽",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "35mm耳机孔",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "无线网卡标准",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "Wi-Fi 5（802.11ac）",
+            "Wi-Fi 6（802.11ax）",
+            "Wi-Fi 6E（802.11ax）"
+          ]
+        },
+        {
+          "name": "蓝牙版本",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "5.0",
+            "4.2",
+            "5.3"
+          ]
+        },
+        {
+          "name": "是否支持4G",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "是否支持5G",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "摄像头像素_万",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            92,
+            100,
+            500
+          ]
+        },
+        {
+          "name": "是否红外人脸识别",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "是否指纹识别",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "扬声器数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            2,
+            4
+          ]
+        },
+        {
+          "name": "是否支持杜比音效",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "散热方式",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "风冷散热",
+            "双风扇散热"
+          ]
+        },
+        {
+          "name": "风扇数量",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            2,
+            0
+          ]
+        },
+        {
+          "name": "TDP功耗_W",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            6,
+            15,
+            28
+          ]
+        },
+        {
+          "name": "整机保修年限_年",
+          "declared_type": "INTEGER",
+          "nullable": true,
+          "sample_values": [
+            1,
+            3
+          ]
+        },
+        {
+          "name": "是否支持军规认证",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "否",
+            "是"
+          ]
+        },
+        {
+          "name": "商品编码",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "NX.VQWAA.001",
+            "HP-340S-G8-I3-001",
+            "XMA2001-GN"
+          ]
+        },
+        {
+          "name": "适用人群",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "学生、教育用户",
+            "学生、商务办公人群",
+            "商务办公人群"
+          ]
+        },
+        {
+          "name": "产地",
+          "declared_type": "TEXT",
+          "nullable": true,
+          "sample_values": [
+            "中国",
+            "韩国"
+          ]
+        },
+        {
+          "name": "包装净重_kg",
+          "declared_type": "REAL",
+          "nullable": true,
+          "sample_values": [
+            1.8,
+            2.1,
+            2.8
+          ]
+        }
+      ]
+    }
+  ],
+  "joins": {
+    "computer_join_main": [
+      "computer_join_config",
+      "computer_join_price"
+    ],
+    "computer_join_config": [
+      "computer_join_main",
+      "computer_join_price"
+    ],
+    "computer_join_price": [
+      "computer_join_main",
+      "computer_join_config"
+    ]
+  }
+}
