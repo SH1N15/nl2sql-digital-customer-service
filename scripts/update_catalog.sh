@@ -72,6 +72,10 @@ fi
 
 web_was_running=false
 web_pid_file="$RUNTIME_DIR/web-agent.pid"
+web_is_responding=false
+if curl -sf http://127.0.0.1:8000/healthz >/dev/null; then
+  web_is_responding=true
+fi
 if [[ -f "$web_pid_file" ]]; then
   web_pid="$(tr -d '[:space:]' < "$web_pid_file")"
   if [[ "$web_pid" =~ ^[0-9]+$ ]] && kill -0 "$web_pid" 2>/dev/null; then
@@ -83,6 +87,12 @@ if [[ -f "$web_pid_file" ]]; then
       sleep 1
     done
   fi
+fi
+
+if [[ "$web_is_responding" == "true" && "$web_was_running" != "true" ]]; then
+  echo "Web Agent is running but has no valid PID recorded by this project." >&2
+  echo "Stop that process manually, then rerun the catalog update." >&2
+  exit 2
 fi
 
 if ! python -m nl2sql.cli catalog-update \
