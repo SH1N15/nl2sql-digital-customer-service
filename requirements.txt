@@ -1,5 +1,6 @@
-# Runtime dependencies for the catalog CLI and Web Agent.
-# GPU model servers are separate processes; see requirements-cloud-a10.freeze.txt.
+# Application dependencies for the catalog CLI and Web Agent.
+# For local vLLM services install requirements-serving-a10.txt.
+# For QLoRA training or local adapter inspection install requirements-training-a10.txt.
 openai>=1.99,<3
 openpyxl>=3.1,<4
 pydantic>=2.10,<3

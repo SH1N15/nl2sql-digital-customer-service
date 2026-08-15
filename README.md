@@ -27,12 +27,40 @@
 GPU 软件栈与云镜像强相关，请先阅读
 [模型与运行时说明](MODEL_NOTICE.md)，不要在可用环境中盲目重装 Torch 或 vLLM。
 
+## 依赖清单
+
+依赖按用途拆分，避免把训练工具误装到只提供推理的环境：
+
+| 清单 | 用途 |
+|---|---|
+| `requirements.txt` | 目录 CLI、FastAPI Web Agent、SQLite 校验和回答层；不启动模型服务 |
+| `requirements-serving-a10.txt` | A10 上启动 Qwen2.5/Qwen3.5 vLLM，包含 `torch`、`transformers`、`vllm` 和 ModelScope 下载依赖 |
+| `requirements-training-a10.txt` | QLoRA 训练及本地适配器检查，额外包含 `peft`、`bitsandbytes`、`accelerate` |
+| `requirements-dev.txt` | 测试和静态检查 |
+| `requirements-cloud-a10.freeze.txt` | 已验证云镜像的项目关键版本记录，不是现有云环境的盲装命令 |
+
+全新 A10 推理环境可执行：
+
+```bash
+python -m pip install -r requirements-serving-a10.txt
+```
+
+已经能运行 vLLM 的云镜像只需确认版本，不要重复安装 Torch、CUDA wheel 或 vLLM；它们必须
+来自同一套兼容组合。训练环境与推理环境建议分开。
+
+这些清单列出项目直接依赖；`vllm` 和 `torch` 会继续解析匹配的 CUDA/NVIDIA、Triton 等传递
+依赖，不需要手工把整套底层 wheel 复制到清单中。也可以使用等价的 Python 包安装方式：
+
+```bash
+python -m pip install ".[serving-a10]"
+```
+
 ## 快速启动
 
 ```bash
 git clone https://github.com/SH1N15/nl2sql-digital-customer-service.git
 cd nl2sql-digital-customer-service
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-serving-a10.txt
 bash scripts/start_demo.sh
 ```
 

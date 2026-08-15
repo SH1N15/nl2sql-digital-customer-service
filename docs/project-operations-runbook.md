@@ -26,6 +26,8 @@ scripts/serve_qwen35_answer_vllm.sh
 configs/catalog-smartphone.example.json
 configs/catalog-tablet.example.json
 requirements.txt
+requirements-serving-a10.txt
+requirements-training-a10.txt
 requirements-cloud-a10.freeze.txt
 ```
 
@@ -46,12 +48,27 @@ bitsandbytes: 0.50.0
 
 ```bash
 cd /mnt/workspace/NL2SQL
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-serving-a10.txt
 ```
 
-`requirements-cloud-a10.freeze.txt` 是成功环境的版本记录。当前云镜像已经能运行 vLLM 时，
-不要再次执行 `pip install -r requirements-cloud-a10.freeze.txt`。Torch、CUDA wheel 和 vLLM
-互相绑定，重装可能直接破坏已经可用的环境。
+`requirements.txt` 只覆盖 Web Agent 和目录 CLI；`requirements-serving-a10.txt` 才是从零
+启动本项目两个 vLLM 服务的清单，包含 Torch、Transformers、vLLM 和 ModelScope。训练或
+适配器检查使用 `requirements-training-a10.txt`，其中增加 PEFT、bitsandbytes 和 accelerate。
+
+`requirements-cloud-a10.freeze.txt` 是成功环境的完整版本记录。当前云镜像已经能运行 vLLM
+时，不要再次执行任何 GPU 清单的安装命令。Torch、CUDA wheel 和 vLLM 互相绑定，重装可能
+直接破坏已经可用的环境；先运行：
+
+```bash
+python - <<'PY'
+import importlib.metadata as m
+for name in ("torch", "transformers", "vllm", "modelscope"):
+    try:
+        print(f"{name}=={m.version(name)}")
+    except m.PackageNotFoundError:
+        print(f"{name}: MISSING")
+PY
+```
 
 ## 3. 端口与显存分配
 

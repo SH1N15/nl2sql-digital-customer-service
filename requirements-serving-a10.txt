@@ -1,0 +1,11 @@
+-r requirements.txt
+
+# Verified NVIDIA A10 / CUDA 12.8 serving stack.
+# The torch wheel must match the CUDA runtime supplied by the image.
+jinja2>=3.1,<4
+huggingface-hub==1.25.1
+modelscope==1.39.0
+modelscope-hub==0.1.8
+torch==2.10.0
+transformers==5.8.1
+vllm==0.19.1

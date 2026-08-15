@@ -1,0 +1,12 @@
+-r requirements.txt
+
+# QLoRA training and local adapter inspection on the verified A10 image.
+accelerate==1.14.0
+bitsandbytes==0.50.0
+jinja2>=3.1,<4
+huggingface-hub==1.25.1
+modelscope==1.39.0
+modelscope-hub==0.1.8
+peft==0.19.1
+torch==2.10.0
+transformers==5.8.1
